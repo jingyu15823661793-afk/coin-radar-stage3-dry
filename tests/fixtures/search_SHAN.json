@@ -1,0 +1,62 @@
+{
+ "code": 0,
+ "data": [
+  {
+   "chainId": "56",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+   "chainName": "BNB Chain",
+   "change": "25604.97",
+   "collectionToken": "0",
+   "decimal": "18",
+   "explorerUrl": "https://web3.okx.com/explorer/bsc/token/0x5384d176485abf7bfa98c97092771c6db24e7777",
+   "holderAmount": "2013",
+   "isCustomToken": "0",
+   "isNativeToken": "0",
+   "isSubscribe": "0",
+   "keyword": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+   "liquidity": "161529.3686071399511275793779539087675533603945546926581975688",
+   "marketCap": "999185.390856062447644087",
+   "matchType": "9999.0",
+   "price": "0.0009991853908560624476440870537529928",
+   "quoteLiquidity": "",
+   "riskControlLevel": "1",
+   "riskLevel": "2",
+   "t": [
+    {
+     "e": {},
+     "k": "flaptax_migrate",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "heatRising",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "flaptax_migrate"
+    ],
+    [
+     "devHoldingRatio_0.000000000000000000"
+    ],
+    [
+     "heatRising"
+    ]
+   ],
+   "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+   "tokenDetailPageUrl": "https://web3.okx.com/token/56/0x5384d176485abf7bfa98c97092771c6db24e7777",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+   "tokenName": "善绵绵",
+   "tokenSupportTradeModeVO": {
+    "supportMemeMode": "0"
+   },
+   "tokenSymbol": "善绵绵",
+   "volume": "2781524.17975188636153183822938874531"
+  }
+ ],
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

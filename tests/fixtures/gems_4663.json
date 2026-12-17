@@ -1,0 +1,51 @@
+{
+ "code": 0,
+ "data": {
+  "gems": [
+   {
+    "currentMcap": "34648.79198824561724574107801063068756157797454045018170795802",
+    "firstSignalMcap": "46794.314048957950295931",
+    "firstSignalRectangleTime": "1797484200000",
+    "firstSignalTime": "1797484678458",
+    "gemsType": "3",
+    "maxIncreaseMultiplier": "2",
+    "maxIncreasePercentage": "145.1721212915",
+    "signalLabel": "3",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/web3/wallet/logo/robinhood_black.png",
+     "chainId": "4663",
+     "chainLogo": "https://static.coinall.ltd/cdn/web3/wallet/logo/robinhood.png",
+     "tokenContractAddress": "0x92cf5e75a8f434e0beef197f4578093a24c11e18",
+     "tokenCreateTime": 1797480953000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2ce6992f24d32c98bbc0fd1f156a8312bd207d629b744f89009e5c2c8ea2870a-f4f50387-8beb-4e8a-b062-732b43682dcd/type=default_90_0?v=1797488953020",
+     "tokenName": "NemoChonk",
+     "tokenSymbol": "NEMOCHONK"
+    }
+   },
+   {
+    "currentMcap": "690857.6256694972735788652548640297623096841972639850226817950",
+    "firstSignalMcap": "454997.188186627243383715",
+    "firstSignalRectangleTime": "1797457200000",
+    "firstSignalTime": "1797457589156",
+    "gemsType": "3",
+    "maxIncreaseMultiplier": "2",
+    "maxIncreasePercentage": "121.7238495812",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/web3/wallet/logo/robinhood_black.png",
+     "chainId": "4663",
+     "chainLogo": "https://static.coinall.ltd/cdn/web3/wallet/logo/robinhood.png",
+     "tokenContractAddress": "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+     "tokenCreateTime": 1788214671000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-35a5caab4c93ab3241409c8c545913ab477334a40fb18c08b753188b4eb4c6a9-4c22799c-67ec-4102-869a-9df9f132d117/type=default_90_0?v=1797457468633",
+     "tokenName": "ROBINCAT",
+     "tokenSymbol": "ROBINCAT"
+    }
+   }
+  ]
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

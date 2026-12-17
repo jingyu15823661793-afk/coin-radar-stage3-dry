@@ -1,0 +1,71 @@
+{
+ "code": 0,
+ "data": {
+  "gems": [
+   {
+    "currentMcap": "1014347.680852035683189871822726089000000000",
+    "firstSignalMcap": "608837.233369897506833414",
+    "firstSignalRectangleTime": "1797506400000",
+    "firstSignalTime": "1797506851017",
+    "gemsType": "3",
+    "maxIncreaseMultiplier": "2",
+    "maxIncreasePercentage": "104.9094609687",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/web3/dex/market/bsc_chain_gray_v3.png",
+     "chainId": "56",
+     "chainLogo": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+     "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+     "tokenCreateTime": 1797502988000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+     "tokenName": "善绵绵",
+     "tokenSymbol": "善绵绵"
+    }
+   },
+   {
+    "currentMcap": "878246.6237090355525215486980440996818040628505380246298169886",
+    "firstSignalMcap": "145817.083471891429425144",
+    "firstSignalRectangleTime": "1797506400000",
+    "firstSignalTime": "1797506656132",
+    "gemsType": "1",
+    "maxIncreaseMultiplier": "10",
+    "maxIncreasePercentage": "922.9322536264",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/web3/dex/market/bsc_chain_gray_v3.png",
+     "chainId": "56",
+     "chainLogo": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+     "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+     "tokenCreateTime": 1797506534000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+     "tokenName": "CoinSight",
+     "tokenSymbol": "CST"
+    }
+   },
+   {
+    "currentMcap": "5861.261387845653268708326257898027000000000",
+    "firstSignalMcap": "47474.932074704621115716",
+    "firstSignalRectangleTime": "1797451200000",
+    "firstSignalTime": "1797451463074",
+    "gemsType": "2",
+    "maxIncreaseMultiplier": "4",
+    "maxIncreasePercentage": "345.1892518868",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/web3/dex/market/bsc_chain_gray_v3.png",
+     "chainId": "56",
+     "chainLogo": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+     "tokenContractAddress": "0x2912ed509ad06adbbfe5d76b4517f31c74397777",
+     "tokenCreateTime": 1797333610000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-768fc6f6b605d9a973806bc478a5128fece81ee720cf024f4db2e215a474ef3f-7aa1142c-5f2c-4105-87f5-6bad901cceee/type=default_90_0?v=1797473018702",
+     "tokenName": "三阳开泰",
+     "tokenSymbol": "祥祥美美善善"
+    }
+   }
+  ]
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

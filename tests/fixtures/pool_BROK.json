@@ -1,0 +1,222 @@
+{
+ "code": 0,
+ "data": {
+  "list": [
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797193814000,
+    "creatorAddress": "FF3LMFkpNQiixnypkhcCufNgmrNY1r6Dn8qsjZ3sh3db",
+    "dexName": "PumpSwap",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://web3.okx.com/explorer/solana/account/GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
+    "feeRate": "0.25",
+    "liquidity": "105333.301802575411190343088220255067432851640127",
+    "onlyProjectName": "PumpSwap",
+    "pairAddress": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pumpswap-none.jpg/type=jpg_350_0?v=1781886615768",
+    "poolTokenInfoList": [
+     {
+      "amount": "66174420.296578",
+      "tokenAmountUsd": "53858.1649158696408828108963824777782035132541450",
+      "tokenContractAddress": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-797bea212c1851f85bd23e4892604ee81bcf85a0b3c5d772de9e2bf7045cd47c-c471eb98-d4c3-4337-8361-5ef18edcb139/type=default_90_0?v=1797518022206",
+      "tokenSymbol": "BROK"
+     },
+     {
+      "amount": "16659746.924614",
+      "tokenAmountUsd": "51475.136886705770307532191837777289229338385982",
+      "tokenContractAddress": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-060078c220cd02ca4954687533a904e4ed3293193d7bd3b22cfec75fb0748eea-71d3fe8e-acfe-4207-b88b-53924aa6ce37/type=default_90_0?v=1797517822386",
+      "tokenSymbol": "AgenC"
+     }
+    ],
+    "projectId": "35051",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://swap.pump.fun",
+    "uniswapV4Family": "0",
+    "versionId": "135636"
+   },
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797426197000,
+    "creatorAddress": "GSqD1C6ASY5jTfpAHuxB5SLNrMbVQcwgLeBG2RnokcMV",
+    "dexName": "Meteora DLMM",
+    "dynamicFeeMode": "1",
+    "explorerUrl": "https://web3.okx.com/explorer/solana/account/5ouVjaptpiNzPPACUYViUSLS7iVU3Wag9far7me4ZPxw",
+    "feeRate": "1",
+    "liquidity": "41821.950307107778631494219775547426303484120185",
+    "onlyProjectName": "Meteora",
+    "pairAddress": "5ouVjaptpiNzPPACUYViUSLS7iVU3Wag9far7me4ZPxw",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/1710498417995.png/type=png_350_0",
+    "poolTokenInfoList": [
+     {
+      "amount": "15805526.105774",
+      "tokenAmountUsd": "12663.7610993154886314942197755474263034841201850",
+      "tokenContractAddress": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-797bea212c1851f85bd23e4892604ee81bcf85a0b3c5d772de9e2bf7045cd47c-c471eb98-d4c3-4337-8361-5ef18edcb139/type=default_90_0?v=1797518022206",
+      "tokenSymbol": "BROK"
+     },
+     {
+      "amount": "505.955044383",
+      "tokenAmountUsd": "29158.18920779229",
+      "tokenContractAddress": "So11111111111111111111111111111111111111112",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/501-So11111111111111111111111111111111111111112-110/type=default_90_0?v=1768981643314",
+      "tokenSymbol": "SOL"
+     }
+    ],
+    "projectId": "15441",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.meteora.ag",
+    "uniswapV4Family": "0",
+    "versionId": "120880"
+   },
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797427549000,
+    "creatorAddress": "43S5gbuHtC3UQxhdEzJpts1S1afmCqoGUEFx5iUhMznM",
+    "dexName": "Meteora DLMM Pro",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://web3.okx.com/explorer/solana/account/6K7Kc8q9Pvub2ZG7PhiEitTZmR1JLrWpGooKQufsduhh",
+    "feeRate": "",
+    "liquidity": "4398.9962183035945951458178521922487987770607124",
+    "onlyProjectName": "Meteora",
+    "pairAddress": "6K7Kc8q9Pvub2ZG7PhiEitTZmR1JLrWpGooKQufsduhh",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/meteora-none.jpg/type=jpg_350_0?v=1783012792326",
+    "poolTokenInfoList": [
+     {
+      "amount": "1880651.425292",
+      "tokenAmountUsd": "1559.1029223035945951458178521922487987770607124",
+      "tokenContractAddress": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-797bea212c1851f85bd23e4892604ee81bcf85a0b3c5d772de9e2bf7045cd47c-c471eb98-d4c3-4337-8361-5ef18edcb139/type=default_90_0?v=1797518022206",
+      "tokenSymbol": "BROK"
+     },
+     {
+      "amount": "2839.893296",
+      "tokenAmountUsd": "2839.893296",
+      "tokenContractAddress": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/810180-0x7581469cb53e786f39ff26e8af6fd750213daced-999/type=default_90_0?v=1782468541500",
+      "tokenSymbol": "USDC"
+     }
+    ],
+    "projectId": "15441",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.meteora.ag/",
+    "uniswapV4Family": "0",
+    "versionId": "142126"
+   },
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797426698000,
+    "creatorAddress": "EpTEt8zmLVuqed5AEQMWbi6eaycQht4z8UDYrAws71cq",
+    "dexName": "Meteora DLMM",
+    "dynamicFeeMode": "1",
+    "explorerUrl": "https://web3.okx.com/explorer/solana/account/2YESqfm9byYkqHz3SSTR3eoxkGfwDUEtUiYG8Nmmip36",
+    "feeRate": "2",
+    "liquidity": "3634.3249611363903737719248112151672707324905",
+    "onlyProjectName": "Meteora",
+    "pairAddress": "2YESqfm9byYkqHz3SSTR3eoxkGfwDUEtUiYG8Nmmip36",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/1710498417995.png/type=png_350_0",
+    "poolTokenInfoList": [
+     {
+      "amount": "1880885.3842",
+      "tokenAmountUsd": "1530.81862683625037377192481121516727073249050",
+      "tokenContractAddress": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-797bea212c1851f85bd23e4892604ee81bcf85a0b3c5d772de9e2bf7045cd47c-c471eb98-d4c3-4337-8361-5ef18edcb139/type=default_90_0?v=1797518022206",
+      "tokenSymbol": "BROK"
+     },
+     {
+      "amount": "36.411741982",
+      "tokenAmountUsd": "2103.50633430014",
+      "tokenContractAddress": "So11111111111111111111111111111111111111112",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/501-So11111111111111111111111111111111111111112-110/type=default_90_0?v=1768981643314",
+      "tokenSymbol": "SOL"
+     }
+    ],
+    "projectId": "15441",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.meteora.ag",
+    "uniswapV4Family": "0",
+    "versionId": "120880"
+   },
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797200881000,
+    "creatorAddress": "9gmvSmcX8xYosKKw6kmWJMytT147A7yQAEBpRi5omkar",
+    "dexName": "Meteora DLMM Pro",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://web3.okx.com/explorer/solana/account/82ESRCgjs9qFbPVMpUVnrEQCvGZrSK9fxijKsz2biF4A",
+    "feeRate": "",
+    "liquidity": "836.6989525984927156083554574835044224022333825",
+    "onlyProjectName": "Meteora",
+    "pairAddress": "82ESRCgjs9qFbPVMpUVnrEQCvGZrSK9fxijKsz2biF4A",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/meteora-none.jpg/type=jpg_350_0?v=1783012792326",
+    "poolTokenInfoList": [
+     {
+      "amount": "148232.962573",
+      "tokenAmountUsd": "120.6441296870327156083554574835044224022333825",
+      "tokenContractAddress": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-797bea212c1851f85bd23e4892604ee81bcf85a0b3c5d772de9e2bf7045cd47c-c471eb98-d4c3-4337-8361-5ef18edcb139/type=default_90_0?v=1797518022206",
+      "tokenSymbol": "BROK"
+     },
+     {
+      "amount": "12.394925098",
+      "tokenAmountUsd": "716.05482291146",
+      "tokenContractAddress": "So11111111111111111111111111111111111111112",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/501-So11111111111111111111111111111111111111112-110/type=default_90_0?v=1768981643314",
+      "tokenSymbol": "SOL"
+     }
+    ],
+    "projectId": "15441",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.meteora.ag/",
+    "uniswapV4Family": "0",
+    "versionId": "142126"
+   }
+  ],
+  "supportTx": true
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

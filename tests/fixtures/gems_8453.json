@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "data": {
+  "gems": [
+   {
+    "currentMcap": "200955.555253159687060309989211368058637139884307120000000000",
+    "firstSignalMcap": "95321.459423715841428920",
+    "firstSignalRectangleTime": "1797448200000",
+    "firstSignalTime": "1797448411981",
+    "gemsType": "3",
+    "maxIncreaseMultiplier": "2",
+    "maxIncreasePercentage": "195.4275605144",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/web3/dex/market/base_grey_new.png",
+     "chainId": "8453",
+     "chainLogo": "https://static.coinall.ltd/cdn/web3/dex/market/base_v2.png",
+     "tokenContractAddress": "0x020eaeee24bcad37cb9a01aa1f8c591c47341ba3",
+     "tokenCreateTime": 1788281791000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-b36bb48a02dee1428a225df6cdf30d86542ef29e241690e23c6cf8b22b87f903-23320abe-7b3f-4649-a3a2-42e61e22ce06/type=default_90_0?v=1797506952661",
+     "tokenName": "SETZ",
+     "tokenSymbol": "SETZ"
+    }
+   }
+  ]
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

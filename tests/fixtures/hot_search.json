@@ -1,0 +1,2993 @@
+{
+ "code": 0,
+ "data": [
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-6.1",
+   "change24H": "-36.79",
+   "change4H": "-13.32",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "3142601.636494004950418484",
+   "price": "0.003145462960245245831251117977126572",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sell",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sell"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"boost\":\"10\",\"tag\":\"ds_boost\",\"timestamp\":1794382440441},{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1771979623656}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "tokenCreateTime": "1771976988000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-060078c220cd02ca4954687533a904e4ed3293193d7bd3b22cfec75fb0748eea-71d3fe8e-acfe-4207-b88b-53924aa6ce37/type=default_90_0?v=1797517822386",
+   "tokenName": "AgenC",
+   "tokenSymbol": "AgenC",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "creatorFee": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "463"
+    },
+    "goldDog": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.052870891803282962"
+    },
+    "quickMigration": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.052870891803279960"
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "111983524.972299"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "156"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "482"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.112085485112811930"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneySell"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.081260316026236416"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"boost\":\"10\",\"tag\":\"ds_boost\",\"timestamp\":1794382440441},{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1771979623656}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.405977"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.038914370967394286"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "149"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.015231251731019090"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sell"
+    }
+   },
+   "totalLiquidity": "778182.982738032812518364",
+   "volume": "268611.20843359572231",
+   "volume24h": "14091656.807087649477327142337469"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-24.04",
+   "change24H": "-36.9",
+   "change4H": "-9.71",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "782022.727947067147157206",
+   "price": "0.0008152631020457773710517403823630033",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1797434895293}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
+   "tokenCreateTime": "1797062159000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-48df8afe79e9a21168df82ea8f2ab88ffdb10cb57fdb9cd4bedb5da8865cd2a7-2a874f2b-a41c-4abd-95c0-872998c1e31f/type=default_90_0?v=1797518100478",
+   "tokenName": "Brok",
+   "tokenSymbol": "BROK",
+   "tokenTagVO": {
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.167240812222830382"
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1797434895293}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorFee": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.08194"
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "70"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.068422176306987169"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "44754712.607219"
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "45"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "166"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.066834558304174882"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "7669"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.046657040169551585"
+    }
+   },
+   "totalLiquidity": "163242.682278254874839347",
+   "volume": "110245.6437121789572372",
+   "volume24h": "4842617.59141456976688803236432"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-3.1",
+   "change24H": "96.27",
+   "change4H": "-26.7",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "1984128.371378005964575833",
+   "price": "0.002347520549642399749383118871322742",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "initialLowLiquidity",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumePlunge",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "initialLowLiquidity"
+    ],
+    [
+     "volumeChangeRate_volumePlunge"
+    ]
+   ],
+   "tokenContractAddress": "3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw",
+   "tokenCreateTime": "1712168022000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-80757d467761428f9b8d2cd5d70f7884b9c9f9c42547b5e9e9636c677522378a-f709ac9c-b94f-4bb6-b517-ed8a93cdc9ac/type=default_90_0?v=1797519319235",
+   "tokenName": "TEH EPIK DUCK",
+   "tokenSymbol": "EPIK",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumePlunge"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.026161468447891030"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "kolHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000003261045388835469"
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.025832"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.345902670126312184"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.0000014102968587175018"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "799483.18348"
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "30"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "204"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.025375720782927019"
+    },
+    "initialLowLiquidity": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000945908152610790"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneySell"
+    }
+   },
+   "totalLiquidity": "281507.932435362208075776",
+   "volume": "27648.718958715526618134",
+   "volume24h": "981204.093492848164221841"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-0.42",
+   "change24H": "12.01",
+   "change4H": "1.11",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "63034352.630374085351268282",
+   "price": "0.151857748617192",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumePlunge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "devAddLiq_CARDS:200.000000000000000000,Unknown:8.006862000000000000"
+    ],
+    [
+     "volumeChangeRate_volumePlunge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":\"1756647040643\"}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+   "tokenCreateTime": "1756252301000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-360f1bc55908c032592221a07f28a87ca13e3a98e8ad51e428295d4328b8b07b-bbc09835-b69b-4b64-9196-6e76fffc9185/type=default_90_0?v=1797517096593",
+   "tokenName": "Collector Crypt",
+   "tokenSymbol": "CARDS",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.807424"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumePlunge"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.638776523287227063"
+    },
+    "devAddLiq": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "CARDS:200.000000000000000000,Unknown:8.006862000000000000"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":\"1756647040643\"}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "dexScreener_tokenProfileUpdate": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "kolHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000788"
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.029037"
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.025075178837035854"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000000"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "56364312.014353"
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "596"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1555"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.005766936466604960"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.028594424978677920"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneySell"
+    }
+   },
+   "totalLiquidity": "5693004.630821107672984339",
+   "volume": "129249.123066659961050321",
+   "volume24h": "3442504.9647995951135122128115"
+  },
+  {
+   "chainId": "196",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/okb_22400.png",
+   "change1H": "4.4",
+   "change24H": "9.56",
+   "change4H": "4.52",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "2723308.530594646756542566",
+   "price": "0.002857801973563888798649015323971314",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "heatRising",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "ignix_migrate",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "creatorMigrationCnt_1"
+    ],
+    [
+     "freshHoldingRatio_0.000038315290062931"
+    ],
+    [
+     "devHoldingRatio_0"
+    ],
+    [
+     "heatRising"
+    ],
+    [
+     "suspectedPhishingWalletHoldingRatio_0.006637"
+    ],
+    [
+     "ignix_migrate"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "creatorMintCnt_1"
+    ]
+   ],
+   "tokenContractAddress": "0x16aa672dda63f5acd0de098c04c4a3e957d1eeee",
+   "tokenCreateTime": "1789859926000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-02062664b41043f012d479d93a08e2fb27529a79bc4535fc9c6e871d455e338c-5e517df9-308b-43af-8aaf-380a74128777/type=default_90_0?v=1797414273482",
+   "tokenName": "TapeOut X",
+   "tokenSymbol": "TAPEOUTX",
+   "tokenTagVO": {
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000038315290062931"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.006637"
+    },
+    "ignix": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    }
+   },
+   "totalLiquidity": "114946.597288860801615705242356632856158742780587898",
+   "volume": "908.04445927984164",
+   "volume24h": "20559.994941552189450891"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "2.33",
+   "change24H": "-7.87",
+   "change4H": "-5.08",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "2482403.216035858789876158",
+   "price": "0.002588717816239852468633503229807645",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumeSurge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "volumeChangeRate_volumeSurge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"boost\":\"10\",\"tag\":\"ds_boost\",\"timestamp\":1796910372688},{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1796846591675}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "tokenCreateTime": "1796817557000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-45e2b6bad1488ef89f246d20e3a73751c6e860cdbb0601155e23de934c17a6f6-6c49ada6-3dba-4ec7-90d6-566fdfebb3a6/type=default_90_0?v=1797519315048",
+   "tokenName": "TwoStrangers",
+   "tokenSymbol": "TWO",
+   "tokenTagVO": {
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000208669739358131"
+    },
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumeSurge"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.024802945050652575"
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"boost\":\"10\",\"tag\":\"ds_boost\",\"timestamp\":1796910372688},{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1796846591675}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorFee": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.145336"
+    },
+    "goldDog": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.091792129593031065"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "121727969.458665"
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "94"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "323"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.051049212986334649"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.126941248398622263"
+    }
+   },
+   "totalLiquidity": "425873.945312782649788056",
+   "volume": "45023.448184679127478253",
+   "volume24h": "2003746.136912963073531641566318"
+  },
+  {
+   "chainId": "56",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+   "change1H": "-1.74",
+   "change24H": "25490.84",
+   "change4H": "203.78",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "1000689.247228886097767813",
+   "price": "0.001000689247228886097767813290422988",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "devHoldingStatus_buy",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "devHoldingStatus_buy"
+    ]
+   ],
+   "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+   "tokenCreateTime": "1797502988000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+   "tokenName": "善绵绵",
+   "tokenSymbol": "善绵绵",
+   "tokenTagVO": {
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000000000000000000"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "28"
+    },
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.004176526456525265"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.055452088069324430"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000000000000000000"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.043863138500286266"
+    },
+    "flaptax": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "119762885.1780475"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "buy"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "4370"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.119762885178047500"
+    }
+   },
+   "totalLiquidity": "161251.088958562997674075",
+   "volume": "108165.617070046238125255",
+   "volume24h": "2780602.62884777291324781822938874531"
+  },
+  {
+   "chainId": "196",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/okb_22400.png",
+   "change1H": "0.77",
+   "change24H": "7.6",
+   "change4H": "7.26",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "222749.566739867947982397",
+   "price": "0.0002229725392791470950774746953961652",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "ignix_migrate",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "snipersTotal_3"
+    ],
+    [
+     "sniperHoldingRatio_0"
+    ],
+    [
+     "creatorMigrationCnt_1"
+    ],
+    [
+     "communityRecognized"
+    ],
+    [
+     "snipersBuy_3"
+    ],
+    [
+     "freshHoldingRatio_0.036355582338017310"
+    ],
+    [
+     "devHoldingRatio_0"
+    ],
+    [
+     "suspectedPhishingWalletHoldingRatio_0.231683"
+    ],
+    [
+     "ignix_migrate"
+    ],
+    [
+     "creatorMintCnt_1"
+    ],
+    [
+     "bundleHoldingRatio_0"
+    ]
+   ],
+   "tokenContractAddress": "0xa3c9287861bf30c0b90691de51c5bfecb90ceeee",
+   "tokenCreateTime": "1790217233000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-28f8d92c522c8f31e3fead777dfbd1ffefd6119ae79e88b16167c885e4dae816-51604537-d0f2-45e3-b9a2-aabbc4ee7a1a/type=default_90_0?v=1797415162104",
+   "tokenName": "Polar",
+   "tokenSymbol": "宝拉",
+   "tokenTagVO": {
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "3"
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "snipersBuy": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "3"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.036355582338017310"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.231683"
+    },
+    "ignix": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    }
+   },
+   "totalLiquidity": "38491.77043175730575952033175267893204681631012825",
+   "volume": "59.396926328205538",
+   "volume24h": "483.43514091109428205834"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "4.42",
+   "change24H": "116.45",
+   "change4H": "11.83",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "3799325.615728295147728689",
+   "price": "0.004134155334445868881291480013388475",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "devBurnToken_1453244.501677000000000000"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"boost\":\"100\",\"tag\":\"ds_boost\",\"timestamp\":1790713347385},{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1790712211240}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+   "tokenCreateTime": "1790711153000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-761cb33ce19f561d2155a2b84e764b02cee22841d5bf9f55a508743ffe091dc8-9076e2d4-ab70-4870-b291-01e012217aee/type=default_90_0?v=1797518063807",
+   "tokenName": "Pino",
+   "tokenSymbol": "PINO",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "devBurnToken": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1453244.501677000000000000"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.063542847672213976"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"boost\":\"100\",\"tag\":\"ds_boost\",\"timestamp\":1790713347385},{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1790712211240}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.361868"
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "7"
+    },
+    "goldDog": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.041205596894643046"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "23"
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "17759709.60486698"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "6"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "143"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.174640951829550071"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "suspectedSameNameToken": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.019324850151622544"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneyBuy"
+    }
+   },
+   "totalLiquidity": "362999.52545359382524583",
+   "volume": "80379.130759807984359328",
+   "volume24h": "1205811.1277964108312456526718"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "1.45",
+   "change24H": "7.24",
+   "change4H": "13.14",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "13046870.760656304888772034",
+   "price": "0.01313707106908204909402027949962004",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sell",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumeSurge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sell"
+    ],
+    [
+     "volumeChangeRate_volumeSurge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1790008598520}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+   "tokenCreateTime": "1790005495000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-dfdc5c4c00ce887152e44ad6c06bdb1ea41aff7d2fb14184e214177115832686-6c436aa5-f004-4954-883d-69b510878a0f/type=default_90_0?v=1797518481476",
+   "tokenName": "Super Inu",
+   "tokenSymbol": "SI",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.207562592809610747"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumeSurge"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1790008598520}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.03689"
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "31"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "64"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000000000000000000"
+    },
+    "quickMigration": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.119548156094851237"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "261"
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "29258662.67427899"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "31"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1226"
+    },
+    "launchlab": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.024186638514380367"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sell"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "5570"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.029460944159683389"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneyBuy"
+    }
+   },
+   "totalLiquidity": "846298.091005777704603806",
+   "volume": "22800.403581216704432016",
+   "volume24h": "1147499.900260374936414121615"
+  },
+  {
+   "chainId": "196",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/okb_22400.png",
+   "change1H": "-0.51",
+   "change24H": "1.12",
+   "change4H": "1.44",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "9478.518104762084505555",
+   "price": "0.000009478518104762084505555039494031023",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "ignix_migrate",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "suspiciousHoldingRatio_0"
+    ],
+    [
+     "creatorMigrationCnt_1"
+    ],
+    [
+     "freshHoldingRatio_0.050073"
+    ],
+    [
+     "suspectedPhishingWalletHoldingRatio_0.098626"
+    ],
+    [
+     "ignix_migrate"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "creatorMintCnt_1"
+    ]
+   ],
+   "tokenContractAddress": "0xcb98ad437e96c16000b124c30338dd59b367eeee",
+   "tokenCreateTime": "1789018633000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-2f3bc8e72aab9f3140ad8bebf202be62f9e823cc5ab9d3ae437ed340620cc054-cd8b9f68-a937-4f66-9ea4-79d62de98904/type=default_90_0?v=1797412214438",
+   "tokenName": "Occupy  Mars",
+   "tokenSymbol": "MARS",
+   "tokenTagVO": {
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.050073"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.098626"
+    },
+    "ignix": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    }
+   },
+   "totalLiquidity": "8399.86434738104463740289739929847179533651339094232",
+   "volume": "1.2092672750134161",
+   "volume24h": "41.7471255671334414"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-1.38",
+   "change24H": "40.6",
+   "change4H": "9.19",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "480590.893488640624198475",
+   "price": "0.0005048467873415719871845650958376488",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "devHoldingStatus_sell",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumeSurge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "devHoldingStatus_sell"
+    ],
+    [
+     "volumeChangeRate_volumeSurge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1796883430411}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+   "tokenCreateTime": "1796858573000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-5c07299a0445edbc27af01d11b89e0e1058f94c518cd2a5a420fae82e31a31ed-082f1fb1-0c10-4974-b347-c9955f9fe5f6/type=default_90_0?v=1797515901686",
+   "tokenName": "bun",
+   "tokenSymbol": "bun",
+   "tokenTagVO": {
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumeSurge"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.007980344753462566"
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1796883430411}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.03668"
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000580"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.054407490839683472"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "30583556.686588"
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "22"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "51"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.130906995552159063"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sell"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.032127138794958769"
+    }
+   },
+   "totalLiquidity": "66509.329106518803027918",
+   "volume": "21461.0970423294322363",
+   "volume24h": "385368.7287172380756325125"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "8.99",
+   "change24H": "90.61",
+   "change4H": "-1.32",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "2443536.938521163283031506",
+   "price": "0.002452745654782994976706811928709472",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumeSurge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "volumeChangeRate_volumeSurge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1788981815315}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
+   "tokenCreateTime": "1788967128000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-34cb7884754cf303c75aabf744452c9ba56476e0c7940e6f63902207d5eea4a5-8cde37bb-cc60-40c2-8fc4-f59ed98ead9c/type=default_90_0?v=1797519336348",
+   "tokenName": "Skynet",
+   "tokenSymbol": "SKYNET",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.239040353425907735"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumeSurge"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1788981815315}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.01809"
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "5"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "51"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "quickMigration": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.111375248042739606"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "27"
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "11303666.27472"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "5"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "252"
+    },
+    "launchlab": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.004364763498595910"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1407"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.011346265285114060"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneyBuy"
+    }
+   },
+   "totalLiquidity": "1179079.816823377627812238",
+   "volume": "45527.659307311584020378",
+   "volume24h": "1026325.0602916610380901087576"
+  },
+  {
+   "chainId": "196",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/okb_22400.png",
+   "change1H": "-1.46",
+   "change24H": "-3.88",
+   "change4H": "-3.49",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "168679.664916794422807232",
+   "price": "0.0001686921201015230216849685969512148",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "heatRising",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "ignix_migrate",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "OG",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "freshHoldingRatio_0.063906834675769140"
+    ],
+    [
+     "devHoldingRatio_0"
+    ],
+    [
+     "heatRising"
+    ],
+    [
+     "suspectedPhishingWalletHoldingRatio_0.118462402624697340"
+    ],
+    [
+     "ignix_migrate"
+    ],
+    [
+     "OG"
+    ]
+   ],
+   "tokenContractAddress": "0x0c9535416fd3b772646c4575e0664fd65afeeeee",
+   "tokenCreateTime": "1787229894000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-039b071b9c08316a92c65bf28257923a317a807613fc0201544d849ce6bcba79-3086f21e-5594-451a-9b1d-84235e2e8bfa/type=default_90_0?v=1797519027107",
+   "tokenName": "IGNIX",
+   "tokenSymbol": "IGNIX",
+   "tokenTagVO": {
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.063906834675769140"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.118462402624697340"
+    },
+    "ignix": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "OG": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    }
+   },
+   "totalLiquidity": "65607.1310140122019307508136322484893577460502030909478815716",
+   "volume": "250.550858164067073",
+   "volume24h": "4700.5764078979658950062"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "10.08",
+   "change24H": "30.05",
+   "change4H": "10.56",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "10981965.632564621443259884",
+   "price": "0.01161853697991704873917878386087092",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sell",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumeSurge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sell"
+    ],
+    [
+     "volumeChangeRate_volumeSurge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"boost\":\"10\",\"tag\":\"ds_boost\",\"timestamp\":1791754600315},{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1791341081184}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "tokenCreateTime": "1791337023000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-923d7157a36c56d0016c128121a5af71da1e0eacf5659e09221cf29bbb488a68-c5041434-ff76-48e1-b11d-1650b0a2106a/type=default_90_0?v=1797519381202",
+   "tokenName": "Claudia",
+   "tokenSymbol": "CLAUDIA",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.273499659948215893"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumeSurge"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"boost\":\"10\",\"tag\":\"ds_boost\",\"timestamp\":1791754600315},{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1791341081184}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.247122"
+    },
+    "creatorFee": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2"
+    },
+    "goldDog": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1735"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "quickMigration": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.204887317077696644"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "177"
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "162229996.852376"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "526"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.044453516047992596"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sell"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "170451"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.171633683872764183"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneyBuy"
+    }
+   },
+   "totalLiquidity": "965438.509845693635545953",
+   "volume": "75422.508370176158334229",
+   "volume24h": "806848.318421836290883329178965"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-5.19",
+   "change24H": "-11.05",
+   "change4H": "-8.08",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "932550.101444363323180444",
+   "price": "0.0009328667021209989849015097594554675",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumePlunge",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "dexScreener_tokenCommunityTakeOver",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "volumeChangeRate_volumePlunge"
+    ],
+    [
+     "dexScreener_tokenCommunityTakeOver"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"boost\":\"50\",\"tag\":\"ds_boost\",\"timestamp\":1794618483495},{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1770288374551}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "tokenCreateTime": "1770281241000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-b8d0affeb2d327cbcf0e15a55182ba2bfaf775d4add76cee1b388f8b1b5b1ed8-f39a378e-8e31-447d-b5ad-64abf1d666b1/type=default_90_0?v=1797504550344",
+   "tokenName": "パンチ",
+   "tokenSymbol": "Punch",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumePlunge"
+    },
+    "creatorFee": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "40"
+    },
+    "goldDog": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "dexScreener_tokenCommunityTakeOver": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "98525062.119574"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "40"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1105"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "6941"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.098558511369415177"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneySell"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.229110711187639797"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"boost\":\"50\",\"tag\":\"ds_boost\",\"timestamp\":1794618483495},{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1770288374551}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.146964"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "61"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.115220647469912615"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "129"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.088534935487051307"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    }
+   },
+   "totalLiquidity": "282372.034837647607680164",
+   "volume": "22319.244100495913752331",
+   "volume24h": "536336.78411948713794665849832"
+  },
+  {
+   "chainId": "196",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/okb_22400.png",
+   "change1H": "0",
+   "change24H": "0",
+   "change4H": "0",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "19490.589548946806480381",
+   "price": "0.00001949058954894680648038150268149616",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "ignix_migrate",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "creatorMigrationCnt_1"
+    ],
+    [
+     "freshHoldingRatio_0.000073"
+    ],
+    [
+     "devHoldingRatio_0"
+    ],
+    [
+     "suspectedPhishingWalletHoldingRatio_0.001614"
+    ],
+    [
+     "ignix_migrate"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "creatorMintCnt_1"
+    ]
+   ],
+   "tokenContractAddress": "0x0933f674bcfec78bd0f4720faf370fd9709feeee",
+   "tokenCreateTime": "1789240620000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-beb6c5184b2d852eeb0459ae216a55336b456c204417d001f4863ff2eaf80ccb-859ea21c-b50d-4e9b-9595-367363236c9b/type=default_90_0?v=1797412824713",
+   "tokenName": "HASHLINGS",
+   "tokenSymbol": "LING",
+   "tokenTagVO": {
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000073"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.001614"
+    },
+    "ignix": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1"
+    }
+   },
+   "totalLiquidity": "12702.6155227567905101883949917303959977790277271484",
+   "volume": "0",
+   "volume24h": "0"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "4.19",
+   "change24H": "10.67",
+   "change4H": "2.13",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "17728822.633803671960089213",
+   "price": "0.01838825223111371571197824064741232",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sell",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "dexScreener_tokenCommunityTakeOver",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "devHoldingStatus_sell"
+    ],
+    [
+     "dexScreener_tokenCommunityTakeOver"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"boost\":\"70\",\"tag\":\"ds_boost\",\"timestamp\":1785244075414},{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1785085830347}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+   "tokenCreateTime": "1785083078000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-17328d74919b434db08b484337a7861462060f9104d925f3223ac696ed4afebe-e2d2ae49-35fc-412c-885a-ce22ee483c86/type=default_90_0?v=1797518015285",
+   "tokenName": "Catecoin",
+   "tokenSymbol": "CATE",
+   "tokenTagVO": {
+    "smartMoneySell": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "suspiciousHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000001"
+    },
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "snipersTotal": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "6"
+    },
+    "goldDog": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.000002"
+    },
+    "quickMigration": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "dexScreener_tokenCommunityTakeOver": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "186139494.788995"
+    },
+    "snipersClear": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2147"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "17509"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.193063016707374481"
+    },
+    "smartMoneyHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "smartMoneyBuy"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.413080501723945464"
+    },
+    "smartMoneyBuy": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"boost\":\"70\",\"tag\":\"ds_boost\",\"timestamp\":1785244075414},{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1785085830347}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.234593"
+    },
+    "cashback": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "275"
+    },
+    "communityRecognized": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.245370074897591998"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "1887"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.015987782201200238"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sell"
+    }
+   },
+   "totalLiquidity": "1597063.402277874426008892",
+   "volume": "45097.490823216458468118",
+   "volume24h": "440886.09175617484721022852397"
+  },
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "change1H": "-4.66",
+   "change24H": "8.82",
+   "change4H": "7.89",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "482637.751325944550219368",
+   "price": "0.0004972091391349991341210939917040973",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "devHoldingStatus_sellAll"
+    ]
+   ],
+   "tokenContractAddress": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+   "tokenCreateTime": "1796666563000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-fd9164dfe58288c25e431cb0d42ff86268a348a71a21ee5924e3bec6106f2fa3-74ddc57f-3af2-4fe5-9757-fc41283deee9/type=default_90_0?v=1797516802886",
+   "tokenName": "Pikku",
+   "tokenSymbol": "Pikku",
+   "tokenTagVO": {
+    "pumpfun": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.006602753860333846"
+    },
+    "creatorFee": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingRatioAth": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.049128"
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "quickMigration": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "366"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.091951809946628958"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "43231555.890284"
+    },
+    "bundleHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "15"
+    },
+    "tradeBotHolderAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "109"
+    },
+    "tradeBotHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.084089354785589376"
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "20452"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.044536765184093826"
+    }
+   },
+   "totalLiquidity": "67976.064904607632201175",
+   "volume": "12086.52014609667",
+   "volume24h": "386165.6389945484937945"
+  },
+  {
+   "chainId": "56",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+   "change1H": "4.63",
+   "change24H": "12.7",
+   "change4H": "0.85",
+   "collectionToken": "0",
+   "companyName": "",
+   "companyNameI18n": "",
+   "marketCap": "454196.15617880778085873",
+   "price": "0.0004541961561788077808587300940014253",
+   "riskControlLevel": "",
+   "riskLevel": "",
+   "t": [
+    {
+     "e": {},
+     "k": "OG",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "devHoldingStatus_sellAll",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "volumeChangeRate_volumePlunge",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "OG"
+    ],
+    [
+     "devHoldingStatus_sellAll"
+    ],
+    [
+     "volumeChangeRate_volumePlunge"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1797105308906}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "0xdc3da7e643bd61b662875858dbb5c0f7a01f7777",
+   "tokenCreateTime": "1797066388000",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-964ed07d26f856eb6d3163ad39af7648e6d314e5a9489b9fe425d2ace9df56d2-923645af-160f-439a-baca-3f485901a265/type=default_90_0?v=1797514245108",
+   "tokenName": "羊foryou",
+   "tokenSymbol": "我羊你啊",
+   "tokenTagVO": {
+    "volumeChangeRate": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "volumePlunge"
+    },
+    "suspectedPhishingWalletHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.104632132738329300"
+    },
+    "flaptax": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "migrate"
+    },
+    "ds_paid": {
+     "tagExt": {
+      "st": "[{\"image\":\"\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1797105308906}]"
+     },
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "sniperHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "creatorMigrationCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "2"
+    },
+    "freshHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.039117127555319645"
+    },
+    "devHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0"
+    },
+    "heatRising": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "bundleHoldingTokenAmount": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "76015067.44051915"
+    },
+    "OG": {
+     "tagExt": null,
+     "tagType": "NO_VALUE",
+     "tagValue": ""
+    },
+    "devHoldingStatus": {
+     "tagExt": null,
+     "tagType": "DISCRETE_VALUE",
+     "tagValue": "sellAll"
+    },
+    "creatorMintCnt": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "60"
+    },
+    "bundleHoldingRatio": {
+     "tagExt": null,
+     "tagType": "CONTINUOUS_VALUE",
+     "tagValue": "0.076015067440519150"
+    }
+   },
+   "totalLiquidity": "69348.653661388706552881",
+   "volume": "15667.607092706128320413",
+   "volume24h": "489896.99339827696036271405435026"
+  }
+ ],
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

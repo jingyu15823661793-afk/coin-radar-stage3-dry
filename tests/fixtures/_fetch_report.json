@@ -1,0 +1,81 @@
+{
+  "proxy": "http://127.0.0.1:33210",
+  "fetched_at": "2026-12-17 22:57:25",
+  "jobs": {
+    "hot_search.json": {
+      "ok": true,
+      "detail": "code=0 bytes=56170 2.3s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/ranking/hot-search"
+    },
+    "gems_501.json": {
+      "ok": true,
+      "detail": "code=0 bytes=942 2.8s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/smartmoney/signal/gems-list?chainId=501"
+    },
+    "gems_56.json": {
+      "ok": true,
+      "detail": "code=0 bytes=2693 3.3s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/smartmoney/signal/gems-list?chainId=56"
+    },
+    "gems_1.json": {
+      "ok": true,
+      "detail": "code=0 bytes=933 3.7s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/smartmoney/signal/gems-list?chainId=1"
+    },
+    "gems_8453.json": {
+      "ok": true,
+      "detail": "code=0 bytes=942 2.6s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/smartmoney/signal/gems-list?chainId=8453"
+    },
+    "gems_4663.json": {
+      "ok": true,
+      "detail": "code=0 bytes=1829 3.4s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/smartmoney/signal/gems-list?chainId=4663"
+    },
+    "gems_196.json": {
+      "ok": true,
+      "detail": "code=0 bytes=89 1.8s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/smartmoney/signal/gems-list?chainId=196"
+    },
+    "search_NOAH.json": {
+      "ok": true,
+      "detail": "code=0 bytes=1691 2.1s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/search?keyword=5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt"
+    },
+    "search_BROK.json": {
+      "ok": true,
+      "detail": "code=0 bytes=1642 3.0s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/search?keyword=AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump"
+    },
+    "search_SHAN.json": {
+      "ok": true,
+      "detail": "code=0 bytes=1440 1.7s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/v2/search?keyword=0x5384d176485abf7bfa98c97092771c6db24e7777"
+    },
+    "allTokens_501.json": {
+      "ok": true,
+      "detail": "code=0 bytes=149271 6.2s attempt=2",
+      "url": "https://web3.okx.com/priapi/v1/dx/trade/multi/allTokens?chainId=501"
+    },
+    "allTokens_56.json": {
+      "ok": true,
+      "detail": "code=0 bytes=153772 9.0s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/trade/multi/allTokens?chainId=56"
+    },
+    "pool_SHAN.json": {
+      "ok": true,
+      "detail": "code=0 bytes=8289 2.5s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/pool/list?chainId=56&tokenContractAddress=0x5384d176485abf7bfa98c97092771c6db24e7777"
+    },
+    "pool_NOAH.json": {
+      "ok": true,
+      "detail": "code=0 bytes=7890 3.9s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/market/pool/list?chainId=501&tokenContractAddress=5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt"
+    },
+    "swap_chain_list.json": {
+      "ok": true,
+      "detail": "code=0 bytes=172892 3.8s attempt=1",
+      "url": "https://web3.okx.com/priapi/v1/dx/public/swap/chain/list"
+    }
+  }
+}

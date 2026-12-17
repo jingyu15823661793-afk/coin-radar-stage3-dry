@@ -1,0 +1,222 @@
+{
+ "code": 0,
+ "data": {
+  "list": [
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797502988000,
+    "creatorAddress": "0x935bbbd07ea8199f7e1c482ed14f2194e05d7381",
+    "dexName": "PancakeSwap",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://web3.okx.com/explorer/bsc/address/0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
+    "feeRate": "0.25",
+    "liquidity": "105609.86085467658515704158098570051276542160329089",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-none.png/type=png_350_0?v=1797479410833",
+    "poolTokenInfoList": [
+     {
+      "amount": "51625438.328945085",
+      "tokenAmountUsd": "52061.385943282740297041580985700512765421603290890",
+      "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+      "tokenSymbol": "善绵绵"
+     },
+     {
+      "amount": "2682.7893242181285",
+      "tokenAmountUsd": "53548.474911393844860000000",
+      "tokenContractAddress": "0x8a01da0a917d6478fe45779d31f512f304e38129",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2936f5578c22d87390c901783709937413976b4115a98d858c220f991264ebde-d920bb55-7838-4626-b0ce-215abf9b1ab0/type=default_90_0?v=1797351001598",
+      "tokenSymbol": "POPMARTB"
+     }
+    ],
+    "projectId": "9206",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance/swap",
+    "uniswapV4Family": "0",
+    "versionId": "3"
+   },
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797505357000,
+    "creatorAddress": "0xa92ad363df8d09e95e3e3e3ac476ab3ccaa04ab8",
+    "dexName": "Uniswap V4",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://app.uniswap.org/explore/pools/bnb/0xb94af27c9cb9fec1c60d341b22d04dafaec8b75cee7115b01e24a7b8aee16fb9",
+    "feeRate": "4",
+    "liquidity": "29310.604415088520395917899797871064803621011238522284",
+    "onlyProjectName": "Uniswap V4",
+    "pairAddress": "0xb94af27c9cb9fec1c60d341b22d04dafaec8b75cee7115b01e24a7b8aee16fb9",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/1786978952893.png/type=png_350_0",
+    "poolTokenInfoList": [
+     {
+      "amount": "226534.16317968396",
+      "tokenAmountUsd": "225.718104365332638797899797871064803621011238522284",
+      "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+      "tokenSymbol": "善绵绵"
+     },
+     {
+      "amount": "29117.497908380574",
+      "tokenAmountUsd": "29084.88631072318775712",
+      "tokenContractAddress": "0x55d398326f99059ff775485246999027b3197955",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/321-0x0039f574ee5cc39bdd162e9a88e3eb1f111baf48-999/type=default_90_0?v=1780290238263",
+      "tokenSymbol": "USDT"
+     }
+    ],
+    "projectId": "34331",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.uniswap.org",
+    "uniswapV4Family": "1",
+    "versionId": "134870"
+   },
+   {
+    "basePoolFeeRate": "0.009999",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 0,
+    "creatorAddress": "",
+    "dexName": "PancakeSwap Infinity CLAMM",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://pancakeswap.finance/liquidity/pool/bsc/0xfec77a6cf945c057b6ae5fc043bf5585e14add4cb576574b51024dc07c7e6292",
+    "feeRate": "0.9999",
+    "liquidity": "19961.786363371006896454621700271746826249664336974",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0xfec77a6cf945c057b6ae5fc043bf5585e14add4cb576574b51024dc07c7e6292",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-v3.png/type=png_350_0?v=1755745800494",
+    "poolTokenInfoList": [
+     {
+      "amount": "1352645.413420661",
+      "tokenAmountUsd": "1377.927810414037066834621700271746826249664336974",
+      "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+      "tokenSymbol": "善绵绵"
+     },
+     {
+      "amount": "18604.882069695726",
+      "tokenAmountUsd": "18583.85855295696982962",
+      "tokenContractAddress": "0x55d398326f99059ff775485246999027b3197955",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/321-0x0039f574ee5cc39bdd162e9a88e3eb1f111baf48-999/type=default_90_0?v=1780290238263",
+      "tokenSymbol": "USDT"
+     }
+    ],
+    "projectId": "9206",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance",
+    "uniswapV4Family": "1",
+    "versionId": "137833"
+   },
+   {
+    "basePoolFeeRate": "0.0503",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797505361000,
+    "creatorAddress": "0x36799459941b074851bb731d73f5fbc0b4eabda3",
+    "dexName": "Uniswap V4",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://app.uniswap.org/explore/pools/bnb/0xc449771ed5a5ee40eef8084858a50b8ae2b283f9ae4124f5d37ab1034d0b34e5",
+    "feeRate": "5.03",
+    "liquidity": "3096.46600082082236439983761606170770131436246242064060668",
+    "onlyProjectName": "Uniswap V4",
+    "pairAddress": "0xc449771ed5a5ee40eef8084858a50b8ae2b283f9ae4124f5d37ab1034d0b34e5",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/1786978952893.png/type=png_350_0",
+    "poolTokenInfoList": [
+     {
+      "amount": "0.003249051944474992",
+      "tokenAmountUsd": "0.0000029199985723198376160617077013143624624206406066800",
+      "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+      "tokenSymbol": "善绵绵"
+     },
+     {
+      "amount": "3099.999997898428",
+      "tokenAmountUsd": "3096.46599790082379208",
+      "tokenContractAddress": "0x55d398326f99059ff775485246999027b3197955",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/321-0x0039f574ee5cc39bdd162e9a88e3eb1f111baf48-999/type=default_90_0?v=1780290238263",
+      "tokenSymbol": "USDT"
+     }
+    ],
+    "projectId": "34331",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.uniswap.org",
+    "uniswapV4Family": "1",
+    "versionId": "134870"
+   },
+   {
+    "basePoolFeeRate": "0.05095",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797504867000,
+    "creatorAddress": "0x87ef8b93afb5dad3562966805dd9a4342e8b8b87",
+    "dexName": "Uniswap V4",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://app.uniswap.org/explore/pools/bnb/0x662dc3bc2e9d8466131d783ad9eb8d11f559096133284147d4851fad1393e9c9",
+    "feeRate": "5",
+    "liquidity": "2113.1844119734657133880403460864983741613783375916696779868",
+    "onlyProjectName": "Uniswap V4",
+    "pairAddress": "0x662dc3bc2e9d8466131d783ad9eb8d11f559096133284147d4851fad1393e9c9",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/1786978952893.png/type=png_350_0",
+    "poolTokenInfoList": [
+     {
+      "amount": "0.003169724490054261",
+      "tokenAmountUsd": "0.0000028486460321430403460864983741613783375916696779868",
+      "tokenContractAddress": "0x5384d176485abf7bfa98c97092771c6db24e7777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-2e732d5bcebc6af1b82e259138827a04daa943359f5fe9eb523abdd0d4055f6f-14f75e14-2ade-469e-99c9-466179f97576/type=default_90_0?v=1797519365659",
+      "tokenSymbol": "善绵绵"
+     },
+     {
+      "amount": "2115.6597310101015",
+      "tokenAmountUsd": "2113.184409124819681245",
+      "tokenContractAddress": "0x55d398326f99059ff775485246999027b3197955",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/321-0x0039f574ee5cc39bdd162e9a88e3eb1f111baf48-999/type=default_90_0?v=1780290238263",
+      "tokenSymbol": "USDT"
+     }
+    ],
+    "projectId": "34331",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://app.uniswap.org",
+    "uniswapV4Family": "1",
+    "versionId": "134870"
+   }
+  ],
+  "supportTx": true
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

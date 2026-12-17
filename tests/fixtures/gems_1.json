@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "data": {
+  "gems": [
+   {
+    "currentMcap": "97896.10608692708744718235278658940000000000",
+    "firstSignalMcap": "68550.873983715980149495",
+    "firstSignalRectangleTime": "1797439200000",
+    "firstSignalTime": "1797439657427",
+    "gemsType": "2",
+    "maxIncreaseMultiplier": "4",
+    "maxIncreasePercentage": "389.5074633880",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/assets/imgs/227/21F7EC00BF87A4DF.png",
+     "chainId": "1",
+     "chainLogo": "https://static.coinall.ltd/cdn/wallet/logo/ETH-20220328.png",
+     "tokenContractAddress": "0x752929d0cc3b4a8ce449d4d58372b616bf2ab936",
+     "tokenCreateTime": 1797436547000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-ee344b7a2ec05c3ecc3ec215d352330fcf3181c1173f9fc96a805792ca93d087-5e27ee07-5696-4cac-b692-5c3a93962440/type=default_90_0?v=1797515061275",
+     "tokenName": "Ether Mini",
+     "tokenSymbol": "ETHER"
+    }
+   }
+  ]
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

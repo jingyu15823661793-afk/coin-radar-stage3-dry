@@ -1,0 +1,54 @@
+{
+ "code": 0,
+ "data": [
+  {
+   "chainId": "56",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/web3/oklinkadmin/picture/new_bsc_chain_color.png",
+   "chainName": "BNB Chain",
+   "change": "9815.5",
+   "collectionToken": "0",
+   "decimal": "18",
+   "explorerUrl": "https://web3.okx.com/explorer/bsc/token/0x52d129d6cfdf877ad207f811992f83894b827777",
+   "holderAmount": "127",
+   "isCustomToken": "0",
+   "isNativeToken": "0",
+   "isSubscribe": "0",
+   "keyword": "0x52d129d6cfdf877ad207f811992f83894b827777",
+   "liquidity": "74322.601337737995940208006776953194806372884043664",
+   "marketCap": "891688.055757251957900335",
+   "matchType": "9999.0",
+   "price": "0.0009009633790084433936972919780109324",
+   "quoteLiquidity": "",
+   "riskControlLevel": "3",
+   "riskLevel": "3",
+   "t": [
+    {
+     "e": {},
+     "k": "flaptax_migrate",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "flaptax_migrate"
+    ],
+    [
+     "devHoldingRatio_0.534795160555786700"
+    ]
+   ],
+   "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+   "tokenDetailPageUrl": "https://web3.okx.com/token/56/0x52d129d6cfdf877ad207f811992f83894b827777",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+   "tokenName": "CoinSight",
+   "tokenSupportTradeModeVO": {
+    "supportMemeMode": "0"
+   },
+   "tokenSymbol": "CST",
+   "volume": "146902.105688900084034486"
+  }
+ ],
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

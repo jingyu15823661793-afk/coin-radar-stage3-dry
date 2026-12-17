@@ -1,0 +1,75 @@
+{
+ "code": 0,
+ "data": [
+  {
+   "chainId": "501",
+   "chainLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+   "chainName": "Solana",
+   "change": "1485.45",
+   "collectionToken": "0",
+   "decimal": "6",
+   "explorerUrl": "https://web3.okx.com/explorer/solana/token/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "holderAmount": "1261",
+   "isCustomToken": "0",
+   "isNativeToken": "0",
+   "isSubscribe": "0",
+   "keyword": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "liquidity": "158288.5613206749745460985547292595410864292188274983",
+   "marketCap": "2509009.732425587689897154",
+   "matchType": "9999.0",
+   "price": "0.002509016432546831427572280063276677",
+   "quoteLiquidity": "",
+   "riskControlLevel": "2",
+   "riskLevel": "3",
+   "t": [
+    {
+     "e": {},
+     "k": "communityRecognized",
+     "m": 1
+    },
+    {
+     "e": {},
+     "k": "launchlab_migrate",
+     "m": 1
+    },
+    {
+     "e": {
+      "h": "1"
+     },
+     "k": "ds_paid",
+     "m": 1
+    }
+   ],
+   "tagList": [
+    [
+     "communityRecognized"
+    ],
+    [
+     "launchlab_migrate"
+    ],
+    [
+     "devHoldingRatio_0.000000000000000000"
+    ],
+    [
+     "ds_paid",
+     {
+      "st": "[{\"image\":\"https://static.coinall.ltd/cdn/web3/dexTag/ds/ds-5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt.jpg/type=default_350_0\",\"tag\":\"ds_profileUpdate\",\"timestamp\":1797449533289}]"
+     }
+    ]
+   ],
+   "tokenContractAddress": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "tokenDetailPageUrl": "https://web3.okx.com/token/501/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "tokenLogoUrl": "https://static.oklink.com/cdn/web3/currency/token/large/shared-logo-c84f646029ba4c4a255fcb15adada9904a459646e16b68ee38e651266c6372bd-8cc043f7-c4b1-4dda-8fd2-b8ad6173384f/type=default_90_0?v=1797516921941",
+   "tokenName": "TryNoah.ai",
+   "tokenSupportTradeModeVO": {
+    "supportMemeMode": "1"
+   },
+   "tokenSymbol": "NOAH",
+   "volume": "2523847.1661148106610047391103"
+  }
+ ],
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

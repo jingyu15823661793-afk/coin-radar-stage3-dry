@@ -1,0 +1,31 @@
+{
+ "code": 0,
+ "data": {
+  "gems": [
+   {
+    "currentMcap": "47694.90830156495808997093106693953979280470005963",
+    "firstSignalMcap": "41339.313636593457454878",
+    "firstSignalRectangleTime": "1797472800000",
+    "firstSignalTime": "1797473146735",
+    "gemsType": "3",
+    "maxIncreaseMultiplier": "3",
+    "maxIncreasePercentage": "293.1452784418",
+    "signalLabel": "1",
+    "tokenInfo": {
+     "chainBWLogoUrl": "https://static.coinall.ltd/cdn/assets/imgs/227/2C597ACB210BFE51.png",
+     "chainId": "501",
+     "chainLogo": "https://static.coinall.ltd/cdn/wallet/logo/SOL-20220525.png",
+     "tokenContractAddress": "13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump",
+     "tokenCreateTime": 1797369105000,
+     "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-87149781c0b2c1b1ed721a473bf3325fbf5ff624f7cd75a3aa42dbe630a776de-6f70c93a-d8f6-46dd-b229-d5b085c0212c/type=default_90_0?v=1797519023444",
+     "tokenName": "Pablito",
+     "tokenSymbol": "Pablito"
+    }
+   }
+  ]
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

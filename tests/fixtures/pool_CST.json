@@ -1,0 +1,222 @@
+{
+ "code": 0,
+ "data": {
+  "list": [
+   {
+    "basePoolFeeRate": "",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 1797506534000,
+    "creatorAddress": "0x099cd230ea18c635224c2f06fafe9675d0c17eec",
+    "dexName": "PancakeSwap",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://web3.okx.com/explorer/bsc/address/0x7bc5c0c084bfd8f8a3b528173c447a315a8818f6",
+    "feeRate": "0.25",
+    "liquidity": "74312.151160310057754108006776953194806372884043664",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0x7bc5c0c084bfd8f8a3b528173c447a315a8818f6",
+    "poolAddressMode": "normal",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-none.png/type=png_350_0?v=1797479410833",
+    "poolTokenInfoList": [
+     {
+      "amount": "41431578.74820536",
+      "tokenAmountUsd": "37076.639010159213790108006776953194806372884043664",
+      "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+      "tokenSymbol": "CST"
+     },
+     {
+      "amount": "83.93938717346899",
+      "tokenAmountUsd": "37235.512150150843964",
+      "tokenContractAddress": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/wallet/logo/WBNB-20220415.png",
+      "tokenSymbol": "WBNB"
+     }
+    ],
+    "projectId": "9206",
+    "routed": true,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance/swap",
+    "uniswapV4Family": "0",
+    "versionId": "3"
+   },
+   {
+    "basePoolFeeRate": "0.905445",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 0,
+    "creatorAddress": "",
+    "dexName": "PancakeSwap Infinity CLAMM",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://pancakeswap.finance/liquidity/pool/bsc/0x70bf417693f21fae9ada4f747ee3a356707c5868d9ac34bc1581ae7d644ef85f",
+    "feeRate": "90.5445",
+    "liquidity": "4.057626546242667968871577421398370449173952108053",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0x70bf417693f21fae9ada4f747ee3a356707c5868d9ac34bc1581ae7d644ef85f",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-v3.png/type=png_350_0?v=1755745800494",
+    "poolTokenInfoList": [
+     {
+      "amount": "0.000890850992392877",
+      "tokenAmountUsd": "0.3883219475840550843",
+      "tokenContractAddress": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/small/56-0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-1?v=1741141935370",
+      "tokenSymbol": "BNB"
+     },
+     {
+      "amount": "3095.110610256693",
+      "tokenAmountUsd": "3.669304598658612884571577421398370449173952108053",
+      "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+      "tokenSymbol": "CST"
+     }
+    ],
+    "projectId": "9206",
+    "routed": false,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance",
+    "uniswapV4Family": "1",
+    "versionId": "137833"
+   },
+   {
+    "basePoolFeeRate": "0.946914",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 0,
+    "creatorAddress": "",
+    "dexName": "PancakeSwap Infinity CLAMM",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://pancakeswap.finance/liquidity/pool/bsc/0x495781ca8c575e2de194fb85046e25b745a86a3ff8618dd9b5ef4744659e4364",
+    "feeRate": "94.6914",
+    "liquidity": "2.8911848297372831526",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0x495781ca8c575e2de194fb85046e25b745a86a3ff8618dd9b5ef4744659e4364",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-v3.png/type=png_350_0?v=1755745800494",
+    "poolTokenInfoList": [
+     {
+      "amount": "0.003316339561524757",
+      "tokenAmountUsd": "1.4455924148686415763",
+      "tokenContractAddress": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/small/56-0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-1?v=1741141935370",
+      "tokenSymbol": "BNB"
+     },
+     {
+      "amount": "18833.597286869997",
+      "tokenAmountUsd": "22.327539734764158137526229792908701945885659327437",
+      "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+      "tokenSymbol": "CST"
+     }
+    ],
+    "projectId": "9206",
+    "routed": false,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance",
+    "uniswapV4Family": "1",
+    "versionId": "137833"
+   },
+   {
+    "basePoolFeeRate": "0.953289",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 0,
+    "creatorAddress": "",
+    "dexName": "PancakeSwap Infinity CLAMM",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://pancakeswap.finance/liquidity/pool/bsc/0xd82883ec073b7c349a0beaf695090abcf5cb07125e83d96fce4dde476dc0e1d1",
+    "feeRate": "95.3289",
+    "liquidity": "1.8923733339097708158",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0xd82883ec073b7c349a0beaf695090abcf5cb07125e83d96fce4dde476dc0e1d1",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-v3.png/type=png_350_0?v=1755745800494",
+    "poolTokenInfoList": [
+     {
+      "amount": "0.002170650761539081",
+      "tokenAmountUsd": "0.9461866669548854079",
+      "tokenContractAddress": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/small/56-0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-1?v=1741141935370",
+      "tokenSymbol": "BNB"
+     },
+     {
+      "amount": "14011.284741203577",
+      "tokenAmountUsd": "16.610608798161727343204168462668426301670873382617",
+      "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+      "tokenSymbol": "CST"
+     }
+    ],
+    "projectId": "9206",
+    "routed": false,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance",
+    "uniswapV4Family": "1",
+    "versionId": "137833"
+   },
+   {
+    "basePoolFeeRate": "0.95688",
+    "buyPoolFeeRate": "",
+    "buyToken0Rate": "",
+    "buyToken1Rate": "",
+    "createTimestamp": 0,
+    "creatorAddress": "",
+    "dexName": "PancakeSwap Infinity CLAMM",
+    "dynamicFeeMode": "0",
+    "explorerUrl": "https://pancakeswap.finance/liquidity/pool/bsc/0x7b9e6c0bbfd725dedf6dc4be043e2767b95e58b3f87a73aec728e71c7017eed5",
+    "feeRate": "95.688",
+    "liquidity": "1.6089927180484640034",
+    "onlyProjectName": "PancakeSwap",
+    "pairAddress": "0x7b9e6c0bbfd725dedf6dc4be043e2767b95e58b3f87a73aec728e71c7017eed5",
+    "poolAddressMode": "poolId",
+    "poolLogoUrl": "https://static.coinall.ltd/cdn/web3/protocol/logo/pancakeswap-v3.png/type=png_350_0?v=1755745800494",
+    "poolTokenInfoList": [
+     {
+      "amount": "0.001845598437770663",
+      "tokenAmountUsd": "0.8044963590242320017",
+      "tokenContractAddress": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/small/56-0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-1?v=1741141935370",
+      "tokenSymbol": "BNB"
+     },
+     {
+      "amount": "12906.672843376775",
+      "tokenAmountUsd": "15.301073202568665874568699925938384397081572724775",
+      "tokenContractAddress": "0x52d129d6cfdf877ad207f811992f83894b827777",
+      "tokenLogoUrl": "https://static.coinall.ltd/cdn/web3/currency/token/large/shared-logo-d7b436dd0920787791c07258b2874cff4daa947fa98f1179b8144d0a08b067e5-980bdfbd-e754-4605-aed9-71afcf823547/type=default_90_0?v=1797506535131",
+      "tokenSymbol": "CST"
+     }
+    ],
+    "projectId": "9206",
+    "routed": false,
+    "sellPoolFeeRate": "",
+    "sellToken0Rate": "",
+    "sellToken1Rate": "",
+    "sniperTaxInfo": null,
+    "swapUrl": "https://pancakeswap.finance",
+    "uniswapV4Family": "1",
+    "versionId": "137833"
+   }
+  ],
+  "supportTx": true
+ },
+ "detailMsg": "",
+ "error_code": "0",
+ "error_message": "",
+ "msg": ""
+}

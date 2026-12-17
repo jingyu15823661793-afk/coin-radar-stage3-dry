@@ -1,0 +1,53 @@
+name: 新币雷达 · 第三阶段连续云端 Dry 监控
+
+# 独立测试仓库专用工作流。
+# 本仓库默认分支即本文件所在分支，GitHub 的 schedule 定时只对默认分支生效，
+# 因此每 5 分钟自动触发可真实运行，且与原 coin-radar-cloud 仓库完全隔离。
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      note:
+        description: '手动触发备注（可留空）'
+        required: false
+        default: 'manual dry'
+
+# 只写审计 artifact；绝不提交状态、绝不推送微信。
+permissions:
+  contents: read
+
+concurrency:
+  group: stage3-dry-monitor
+  cancel-in-progress: false
+
+jobs:
+  dry-monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: 拉取本仓库 Dry 代码
+        uses: actions/checkout@v4
+
+      - name: 设置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # 关键：本工作流不注入任何推送密钥，也不调用任何推送函数。
+      # 本步只运行只读 Dry 记录器，不执行正式版的 normal/test 推送路径。
+      - name: 运行第三阶段 Dry 监控（只读记录）
+        run: |
+          python dry_monitor.py 2>&1 | tee dry_stdout.log
+          test ${PIPESTATUS[0]} -eq 0
+
+      - name: 上传本轮 Dry 审计证据
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-round-${{ github.run_id }}
+          path: |
+            dry_rounds/
+            dry_stdout.log
+          if-no-files-found: warn
+          retention-days: 14
