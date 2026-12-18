@@ -18,12 +18,14 @@
 """
 import copy
 import gzip
+import hashlib
 import json
 import os
 import sys
 import uuid
 from datetime import datetime, timedelta, timezone
 
+import background
 import radar
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -33,21 +35,32 @@ STATE_DIR = os.path.join(BASE_DIR, ".dry-state")
 DAILY_DIR = os.path.join(BASE_DIR, "daily_summary")
 STATE_FILE = os.path.join(STATE_DIR, "token_states.json")
 HEARTBEAT_FILE = os.path.join(STATE_DIR, "heartbeat.json")
+STATE_META_FILE = os.path.join(STATE_DIR, "state_meta.json")
 
-SCHEMA = 2
+SCHEMA = 3
 UNKNOWN = "unknown"
 MAX_PRICE_POINTS = 288      # 5 分钟粒度，约 24 小时
 MAX_TRANSITIONS = 200
 MAX_TRACKED_COINS = 500
 VERIFY_PER_ROUND = 8        # 与 radar.MAX_VERIFY_PER_RUN 一致，避免请求量失控
 HEARTBEAT_GAP_MIN = 10
+SCHEDULE_EXPECTED_MIN = 5   # workflow cron 目标间隔；实际由平台调度，不保证
 BJ_TZ = timezone(timedelta(hours=8))
 
+# 生命周期状态与风险标签彻底分离：生命周期只描述活跃度阶段。
 LIFECYCLE_STATUSES = (
-    "discovered", "dormant", "warming", "active", "breakout_candidate",
-    "overheated", "declining", "rejected", "unavailable",
+    "discovered", "dormant", "warming", "active", "declining", "rejected", "unavailable",
 )
-ACTIVE_STATUSES = ("warming", "active", "breakout_candidate", "overheated")
+ACTIVE_STATUSES = ("warming", "active")
+# 风险标签独立记录，可与任一生命周期状态并存，不改变状态本身。
+RISK_LABEL_NAMES = (
+    "suspected_overheated", "low_liquidity", "contract_risk",
+    "data_missing", "historical_high_multiplier",
+)
+RESTORE_STATUSES = (
+    "fresh_start", "restored", "state_cache_lost",
+    "state_mismatch_or_partial", "legacy_no_meta", "corrupt",
+)
 
 
 def iso_utc(dt):
@@ -86,6 +99,76 @@ def atomic_write_json(path, data):
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
     os.replace(tmp, path)
+
+
+# ---------------------------------------------------------------------
+# 跨轮状态恢复证据（缓存丢失/过期/损坏/首轮 都区分开）
+# ---------------------------------------------------------------------
+
+def _state_digest(state):
+    """对 coins 的 key 与首次发现时间做稳定摘要，作为跨轮一致性指纹。"""
+    coins = (state or {}).get("coins", {}) or {}
+    parts = []
+    for k in sorted(coins):
+        rec = coins[k] or {}
+        parts.append(f"{k}|{rec.get('first_discovered_at', '')}|{rec.get('status', '')}")
+    raw = ";".join(parts).encode("utf-8")
+    return hashlib.sha256(raw).hexdigest()[:16]
+
+
+def assess_state_restore(state, heartbeat, meta, now):
+    """判定本轮状态来自哪种恢复路径，返回结构化证据。
+
+    关键修复：缓存丢失时，旧币的 first_discovered_at 不能丢失。
+    若状态文件为空但心跳显示上一轮曾成功运行，则标记 cache_lost；
+    此时绝不把状态文件里的“空”解释成“所有币都是新发现”。
+    """
+    hb_last = heartbeat.get("last_success_utc") or heartbeat.get("last_success_at")
+    coins = (state or {}).get("coins", {}) or {}
+    evidence = {
+        "status": UNKNOWN,
+        "checked_at_utc": iso_utc(now),
+        "has_state_file": bool(state),
+        "state_coins_count": len(coins),
+        "heartbeat_last_success_utc": hb_last or UNKNOWN,
+        "meta_saved_by_run": (meta or {}).get("saved_by_run", UNKNOWN),
+        "meta_saved_at_utc": (meta or {}).get("saved_at_utc", UNKNOWN),
+        "state_digest": _state_digest(state),
+        "meta_digest": (meta or {}).get("state_digest", UNKNOWN),
+        "note": "",
+    }
+    if not hb_last and not coins:
+        evidence["status"] = "fresh_start"
+        evidence["note"] = "无心跳且无状态：确认为首次运行，非缓存丢失"
+    elif hb_last and not coins:
+        evidence["status"] = "state_cache_lost"
+        evidence["note"] = ("心跳证明上一轮曾运行，但状态为空：判定缓存丢失。"
+                            "本轮不会把任何币当作新发现，first_seen 采用候选自带发现时间。")
+    elif coins and not meta:
+        evidence["status"] = "legacy_no_meta"
+        evidence["note"] = "有状态但无写入元数据：旧格式，保留状态但标记为无写入证据"
+    elif coins and meta and evidence["state_digest"] != evidence["meta_digest"] and \
+            evidence["meta_digest"] != UNKNOWN:
+        evidence["status"] = "state_mismatch_or_partial"
+        evidence["note"] = "状态指纹与写入元数据不一致：疑似部分恢复/并发覆盖，保留并告警"
+    elif coins:
+        evidence["status"] = "restored"
+        evidence["note"] = "状态存在且与写入元数据一致：认定跨轮恢复成功"
+    else:
+        evidence["status"] = "corrupt"
+        evidence["note"] = "无法识别的恢复路径，按最保守处理并告警"
+    return evidence
+
+
+def build_state_meta(state, run_id, now):
+    return {
+        "schema": SCHEMA,
+        "saved_by_run": str(run_id or "local"),
+        "saved_at_utc": iso_utc(now),
+        "state_coins_count": len((state or {}).get("coins", {}) or {}),
+        "state_digest": _state_digest(state),
+        "note": "仅为恢复一致性证据，不作为永久数据库；永久历史以逐轮 round/gzip 快照为准",
+    }
 
 
 def fnum(v):
@@ -395,72 +478,139 @@ def truthy_flag(v):
     return v is True or str(v).strip().lower() in ("1", "true", "yes")
 
 
-def classify_lifecycle(snap, prev, now):
-    """仅用当前快照 + 已保存历史做研究性状态判定，不参与推送。"""
+def _adjacent(prev_hist, field_name):
+    """只取上一轮「已保存」的同口径字段，绝不读取未来轮次。返回 (prev, has_prev)。"""
+    if not prev_hist:
+        return None, False
+    last = prev_hist[-1]
+    return last.get(field_name), True
+
+
+def build_risk_labels(snap, prev, now):
+    """风险标签独立于生命周期：同一状态可同时带多个风险标签，且不改变状态。
+
+    修复要点：
+      - 历史累计涨幅 max_increase_multiplier 只标注为历史事实，不用于判定「当前过热」；
+      - 当前过热只用「相邻轮同口径现价涨幅」，且必须有连续两轮数据；
+      - 合约风险来自实际字段或硬性拒绝原因，不由行情推断；
+      - 启动关键字段缺失时打 data_missing，不编造启动信号。
+    """
+    labels = []
     captured = snap["market_snapshot"]["captured_at_utc"]
+
+    def add(name, value, reason, source):
+        labels.append({"name": name, "value": value, "reason": reason,
+                       "source": source, "checked_at_utc": captured,
+                       "research_only": True})
+
+    prev_hist = (prev or {}).get("history") or []
+    price = metric(snap, "price")
+    prev_price, has_prev = _adjacent(prev_hist, "price")
+    if has_prev and price is not None and fnum(prev_price) not in (None, 0) and price > 0:
+        step_pct = (price - fnum(prev_price)) / fnum(prev_price) * 100
+        if step_pct > 50:
+            add("suspected_overheated", round(step_pct, 2),
+                f"相邻轮现价上涨 {step_pct:.1f}%，疑似短期过热（仅相邻轮同口径现价，非历史累计）",
+                "相邻轮 price 快照")
+
+    liq = metric(snap, "liquidity")
+    if liq is not None and liq <= 0:
+        add("low_liquidity", liq, "流动性非正，疑似流动性不足", "liquidity 快照")
+
     hard = hard_reject_reasons(snap)
     if hard:
-        return "rejected", "；".join(hard), "high", True, hard
+        add("contract_risk", "hard", "；".join(hard), "allTokens/search 风险字段")
+
+    mult = metric(snap, "max_increase_multiplier")
+    if mult is not None and fnum(mult) is not None and fnum(mult) > 5:
+        add("historical_high_multiplier", fnum(mult),
+            "gems 历史累计最大涨幅倍数偏高，仅作历史标注，不代表当前过热、不改变生命周期",
+            "gems-list.maxIncreaseMultiplier")
+
+    missing = []
+    for k in ("volume_5m", "buy_count", "sell_count"):
+        if (snap.get("market_snapshot", {}).get(k, {}) or {}).get("status") == UNKNOWN:
+            missing.append(k)
+    if (snap.get("participants", {}).get("unique_buyers", {}) or {}).get("status") == UNKNOWN:
+        missing.append("unique_buyers")
+    if missing:
+        add("data_missing", len(missing),
+            f"启动/参与者关键字段缺失（{','.join(missing)}），不得据此认定真实启动",
+            "本轮快照字段状态")
+    return labels
+
+
+def classify_lifecycle(snap, prev, now):
+    """仅用「当前快照 + 上一轮已保存的同口径数据」做研究性状态判定，不参与推送。
+
+    返回 (status, reason, confidence, risk_labels, permanent_reject, hard_reasons)。
+    严格修复：
+      - 不混用 24h 滚动成交额与 5 分钟成交额（后者无数据时恒为 unknown）；
+      - 首轮没有上一轮成交额时，不得把累计成交额当作「放量增长」；
+      - 历史累计涨幅/24h/1h 涨幅只进风险标签，不直接把生命周期改成过热；
+      - 缺少连续数据时保持 dormant 并标 unknown，不编造 warming/active。
+    """
+    hard = hard_reject_reasons(snap)
+    risk_labels = build_risk_labels(snap, prev, now)
+    if hard:
+        return "rejected", "；".join(hard), "high", risk_labels, True, hard
 
     if prev and prev.get("permanent_reject_reasons"):
         still = [r for r in prev["permanent_reject_reasons"] if r in hard]
         if still or not prev.get("reject_recheck_ok"):
             return ("rejected",
                     "此前存在硬性安全风险；未获得可解除该风险的证据，不因行情上涨恢复",
-                    "high", True, prev["permanent_reject_reasons"])
+                    "high", risk_labels, True, prev["permanent_reject_reasons"])
 
     detail_state = snap["okx_operability"]["C_pool_route"].get("raw_state")
     if detail_state in ("空数据", "池子消失") and not snap["okx_operability"]["C_pool_route"]["hit"]:
-        return "unavailable", "pool/list 无池或池子消失", "medium", False, []
+        return "unavailable", "pool/list 无池或池子消失", "medium", risk_labels, False, []
 
     price = metric(snap, "price")
-    vol = metric(snap, "volume_24h")
+    vol24 = metric(snap, "volume_24h")  # 24h「滚动」成交额，不是 5 分钟成交额
     liq = metric(snap, "liquidity")
-    ch1 = metric(snap, "change_1h")
-    ch24 = metric(snap, "change_24h")
-    mult = metric(snap, "max_increase_multiplier")
     prev_hist = (prev or {}).get("history") or []
-    last = prev_hist[-1] if prev_hist else {}
-
-    if ch24 is not None and ch24 > radar.MAX_CHANGE_24H:
-        return "overheated", f"24h 变化 {ch24:.1f}% 超过正式防追高上限，仅观察不推送", "medium", False, []
-    if mult is not None and mult > 5:
-        return "overheated", f"gems 最大涨幅倍数 {mult:.2f} 已高，仅观察不推送", "medium", False, []
-    if ch1 is not None and ch1 > radar.MAX_CHANGE_1H:
-        return "overheated", f"1h 变化 {ch1:.1f}% 超过正式防追高上限，仅观察不推送", "medium", False, []
-
-    prev_price = fnum(last.get("price"))
-    prev_vol = fnum(last.get("volume_24h"))
-    prev_liq = fnum(last.get("liquidity"))
-    price_drop = (prev_price is not None and price is not None and prev_price > 0
-                  and price <= prev_price * 0.85)
-    vol_drop = (prev_vol is not None and vol is not None and prev_vol > 0
-                and vol <= prev_vol * 0.5)
-    if price_drop or vol_drop:
-        reasons = []
-        if price_drop:
-            reasons.append(f"价格较上轮下降 {(1 - price / prev_price) * 100:.1f}%")
-        if vol_drop:
-            reasons.append(f"24h 成交额较上轮下降 {(1 - vol / prev_vol) * 100:.1f}%")
-        return "declining", "；".join(reasons), "low", False, []
-
-    vol_up = vol is not None and (prev_vol is None or (prev_vol > 0 and vol >= prev_vol * 1.5))
-    liq_not_worse = liq is None or prev_liq is None or liq >= prev_liq * 0.9
-    price_break = (prev_price is not None and price is not None and prev_price > 0
-                   and price >= prev_price * 1.05)
+    prev_price, has_price_prev = _adjacent(prev_hist, "price")
+    prev_vol, has_vol_prev = _adjacent(prev_hist, "volume_24h")
+    prev_liq, has_liq_prev = _adjacent(prev_hist, "liquidity")
     pool_ok = snap["okx_operability"]["C_pool_route"]["hit"]
 
-    if vol is not None and vol >= radar.WARN_MIN_VOL_M5 * 4 and vol_up and liq_not_worse and pool_ok:
-        if price_break and ch1 is not None and ch1 > 0:
-            return ("breakout_candidate",
-                    "成交额放大、价格突破前一轮采样价、池路径确认；独立买家数据不可得，仅为研究候选",
-                    "low", False, [])
-        return "active", "成交额明显放大且流动性未恶化；尚未确认独立参与者", "low", False, []
-    if vol is not None and vol >= radar.WARN_MIN_VOL_M5 and vol_up:
-        return "warming", "成交额较上轮上升至活跃阈值附近；需继续观察参与者与流动性", "low", False, []
-    if vol is None or vol < radar.WARN_MIN_VOL_M5:
-        return "dormant", "当前成交额低于活跃观察阈值或不可得；保留跟踪不删除", "low", False, []
-    return "dormant", "未达到活跃判定条件；保留跟踪", "low", False, []
+    price_step = None
+    if has_price_prev and price is not None and fnum(prev_price) not in (None, 0):
+        price_step = (price - fnum(prev_price)) / fnum(prev_price) * 100
+    vol24_step = None
+    if has_vol_prev and vol24 is not None and fnum(prev_vol) not in (None, 0):
+        vol24_step = (vol24 - fnum(prev_vol)) / fnum(prev_vol) * 100
+    liq_not_worse = (not has_liq_prev or fnum(prev_liq) in (None, 0)
+                     or liq is None or liq >= fnum(prev_liq) * 0.9)
+
+    # 衰退：只用相邻轮同口径数据；首轮无上一轮则绝不判衰退。
+    if (price_step is not None and price_step <= -15) or \
+            (vol24_step is not None and vol24_step <= -50):
+        reasons = []
+        if price_step is not None and price_step <= -15:
+            reasons.append(f"相邻轮现价下降 {abs(price_step):.1f}%")
+        if vol24_step is not None and vol24_step <= -50:
+            reasons.append(f"相邻轮 24h 滚动成交额下降 {abs(vol24_step):.1f}%")
+        return "declining", "；".join(reasons), "low", risk_labels, False, []
+
+    # 启动判定：必须有连续两轮价格 + 两轮 24h 滚动额，才允许进入 warming/active。
+    # 首轮（无 prev）或任一关键口径缺失 → dormant + unknown，绝不把累计额当增长。
+    has_continuous = has_price_prev and has_vol_prev and price_step is not None and vol24_step is not None
+    if not has_continuous:
+        return ("dormant",
+                "缺少连续两轮同口径数据（现价或 24h 滚动成交额），无法判定启动，标记 unknown 并保留跟踪",
+                "low", risk_labels, False, [])
+
+    if vol24_step >= 50 and price_step >= 5 and liq_not_worse and pool_ok:
+        return ("active",
+                "相邻轮 24h 滚动成交额与现价同步上升、池路径已确认；独立买家数据不可得，仅研究候选",
+                "low", risk_labels, False, [])
+    if vol24_step >= 20 and liq_not_worse:
+        return ("warming",
+                "相邻轮 24h 滚动成交额上升至观察阈值附近；参与者数据不可得，需继续观察",
+                "low", risk_labels, False, [])
+    return "dormant", "未达到相邻轮启动判定条件；保留跟踪不删除", "low", risk_labels, False, []
 
 
 def update_states(states, snapshots, now):
@@ -481,7 +631,8 @@ def update_states(states, snapshots, now):
         if len(coins) >= MAX_TRACKED_COINS and prev is None:
             continue
 
-        status, reason, confidence, permanent_reject, hard_reasons = classify_lifecycle(snap, prev, now)
+        status, reason, confidence, risk_labels, permanent_reject, hard_reasons = \
+            classify_lifecycle(snap, prev, now)
         if prev is None:
             prev_status = "discovered"
             rec = {
@@ -490,21 +641,25 @@ def update_states(states, snapshots, now):
                 "source": ident.get("discovery_source"), "first_discovered_at": first_seen,
                 "last_seen_at": captured, "status": prev_status, "status_since": captured,
                 "permanent_reject_reasons": [], "missed_rounds": 0,
-                "history": [], "transitions": [],
+                "history": [], "transitions": [], "risk_labels": [], "verify_rotation": {},
             }
             transitions.append({"time": captured, "key": key, "symbol": ident.get("symbol"),
                                 "from": prev_status, "to": status, "reason": reason,
-                                "confidence": confidence, "research_only": True})
+                                "confidence": confidence, "risk_labels": [x["name"] for x in risk_labels],
+                                "research_only": True})
         else:
             rec = prev
             prev_status = rec.get("status", "discovered")
             if prev_status != status:
                 transitions.append({"time": captured, "key": key, "symbol": ident.get("symbol"),
                                     "from": prev_status, "to": status, "reason": reason,
-                                    "confidence": confidence, "research_only": True})
+                                    "confidence": confidence, "risk_labels": [x["name"] for x in risk_labels],
+                                    "research_only": True})
             rec["last_seen_at"] = captured
             rec["missed_rounds"] = 0
 
+        rec["risk_labels"] = risk_labels  # 风险标签独立、逐轮覆盖，与生命周期状态解耦
+        snap["risk_labels"] = risk_labels
         if prev_status != status:
             rec["status"] = status
             rec["status_since"] = captured
@@ -570,22 +725,146 @@ def enrich_derived_fields(snapshots, states):
 # 一轮采集
 # ---------------------------------------------------------------------
 
-def select_verify_candidates(audit, states):
-    def priority(a):
-        if a.get("decision") == "fresh":
-            return 0
-        st = (states.get("coins", {}).get(a.get("key")) or {}).get("status")
-        if st in ACTIVE_STATUSES:
-            return 1
-        return 2
-    ordered = sorted(audit, key=lambda a: (priority(a), str(a.get("symbol") or "")))
-    return ordered[:VERIFY_PER_ROUND]
+def score_verify_candidate(a, states, measured):
+    """多因子评分：越早发现、越疑似启动、越久未验证，分数越高。
+
+    不再「按币名排序取前 8」。评分只用当时已保存的状态与本轮已知字段，
+    不使用未来数据。返回 (score, reason_codes)。
+    """
+    reasons = []
+    score = 0.0
+    key = a.get("key")
+    coins = states.get("coins", {}) or {}
+    prev = coins.get(key) or {}
+
+    # 1) 新发现优先（正式 30 分钟窗口内）
+    if a.get("decision") == "fresh":
+        score += 100
+        reasons.append("fresh_new_discovery")
+
+    # 2) 状态转换优先：沉寂(dormant/discovered)转升温(warming/active)
+    prev_status = prev.get("status")
+    cur_signal = measured.get(key, {}).get("signal", "unknown")
+    if prev_status in ("dormant", "discovered", "declining") and cur_signal in ("warming", "active"):
+        score += 60
+        reasons.append("dormant_to_warming_or_active")
+    elif cur_signal in ("warming", "active"):
+        score += 40
+        reasons.append("active_activity_detected")
+
+    # 3) 真实成交增长优先（相邻轮 24h 滚动额同步上升，非首轮累计额）
+    growth = measured.get(key, {}).get("vol24_step_pct")
+    if growth is not None and growth >= 20:
+        score += min(50, growth / 2.0)
+        reasons.append("volume_growth_vs_prev_round")
+
+    # 4) 轮转：越久未验证越优先，避免长期观察币永久排不上
+    last_ver = prev.get("last_verified_at_utc")
+    if not last_ver:
+        score += 15
+        reasons.append("never_verified")
+    else:
+        hours = measured.get("now_hours_since", {}).get(key)
+        if hours is not None:
+            # 轮转权重足够高，保证「久未验证的观察币」能排到从未验证之外的新观察币之前，
+            # 避免长期沉寂币永久得不到验证。
+            score += min(90, hours * 1.5)
+            reasons.append("rotation_stale_verification")
+
+    # 硬性风险币不占用验证预算
+    if prev.get("permanent_reject_reasons"):
+        score -= 200
+        reasons.append("permanently_rejected_low_priority")
+    return round(score, 2), reasons
 
 
-def collect_round(states, heartbeat):
+def select_verify_candidates(audit, states, measured=None, now=None):
+    """返回 (selected, decision_log)。decision_log 记录每币是否验证及原因。"""
+    measured = measured or {}
+    now = now or datetime.now(timezone.utc)
+    now_ts = now
+
+    # 预计算「距上次验证小时数」供轮转使用
+    hours_since = {}
+    for a in audit:
+        prev = (states.get("coins", {}) or {}).get(a.get("key")) or {}
+        last_ver = prev.get("last_verified_at_utc")
+        dt = parse_iso(last_ver)
+        if dt:
+            hours_since[a.get("key")] = round((now_ts - dt).total_seconds() / 3600.0, 2)
+    measured = dict(measured)
+    measured["now_hours_since"] = hours_since
+
+    scored = []
+    for a in audit:
+        score, reasons = score_verify_candidate(a, states, measured)
+        scored.append((a, score, reasons))
+    # 排序：分数降序 -> fresh 优先 -> 首次发现时间新优先 -> key 稳定兜底（不再用币名字典序）
+    scored.sort(key=lambda x: (
+        -x[1],
+        0 if x[0].get("decision") == "fresh" else 1,
+        _time_sort_key(x[0].get("discovery_time")),
+        str(x[0].get("key") or ""),
+    ))
+
+    selected, decision_log = [], []
+    for rank, (a, score, reasons) in enumerate(scored):
+        chosen = rank < VERIFY_PER_ROUND
+        decision_log.append({
+            "key": a.get("key"), "symbol": a.get("symbol"), "rank": rank + 1,
+            "score": score, "reasons": reasons, "verified": chosen,
+            "decision": "verified_this_round" if chosen else "deferred_budget_or_priority",
+            "note": ("未验证仅表示本轮预算/优先级轮转，不代表失败或不可交易"
+                     if not chosen else ""),
+        })
+        if chosen:
+            selected.append(a)
+    return selected, decision_log
+
+
+def _time_sort_key(ts):
+    """新时间排前：返回负的 epoch 秒；无效时间排后。"""
+    dt = parse_iso(ts)
+    if not dt:
+        return float("inf")
+    return -dt.timestamp()
+
+
+def compute_round_signals(audit, states):
+    """用当前轮审计行情 + 上一轮已保存快照，计算本轮验证优先级所需的启动信号。
+
+    仅用「当时已获得」与「上一轮已保存」数据；首轮 prev 缺失时信号为 unknown。
+    """
+    out = {}
+    for a in audit:
+        key = a.get("key")
+        prev = (states.get("coins", {}) or {}).get(key) or {}
+        hist = prev.get("history") or []
+        last = hist[-1] if hist else {}
+        mkt = a.get("market_snapshot_from_discovery") or {}
+        price = fnum(mkt.get("price"))
+        vol24 = fnum(mkt.get("volume24h") or mkt.get("volume"))
+        pprice, pvol = fnum(last.get("price")), fnum(last.get("volume_24h"))
+        step = None
+        if pvol not in (None, 0) and vol24 is not None:
+            step = round((vol24 - pvol) / abs(pvol) * 100, 2)
+        signal = "unknown"
+        if price is not None and pprice not in (None, 0) and step is not None:
+            if step >= 20 and price >= pprice * 1.02:
+                signal = "active"
+            elif step >= 10:
+                signal = "warming"
+        out[key] = {"signal": signal, "vol24_step_pct": step,
+                    "has_prev": bool(hist)}
+    return out
+
+
+def collect_round(states, heartbeat, restore_evidence=None, background_info=None):
     started = datetime.now(timezone.utc)
     started_bj = datetime.now(BJ_TZ)
     captured = iso_utc(started)
+    restore_evidence = restore_evidence or {"status": UNKNOWN, "note": "未提供恢复证据"}
+    background_info = background_info or {"status": "not_checked", "note": "本轮未检查背景数据"}
 
     radar.start_raw_capture()
     try:
@@ -594,11 +873,21 @@ def collect_round(states, heartbeat):
         radar.stop_raw_capture()
         raise
 
+    # 缓存丢失时：不得因为状态为空而把所有币当成新发现。
+    # 用候选自带的发现时间作为 first_seen（见下方 snapshots 构建），并在告警中标注。
+    if restore_evidence.get("status") == "state_cache_lost":
+        alerts_cache_loss = ("状态缓存丢失：上一轮曾运行但状态为空；本轮 first_seen 采用候选自带发现时间，"
+                             "不制造大批新发现，按保守方式重建状态")
+    else:
+        alerts_cache_loss = ""
+
+    measured = compute_round_signals(audit, states)
     verify_records = []
     verify_by_key = {}
     budget = {"left": radar.MAX_VERIFY_CALLS_PER_RUN}
     chain_ids, chain_err = radar.fetch_swap_chain_ids(budget)
-    selected = select_verify_candidates(audit, states)
+    selected, verify_decision_log = select_verify_candidates(audit, states, measured, started)
+    verified_keys = set()
     for a in selected:
         rec = {
             "key": a.get("key"), "chain": str(a.get("chain") or ""),
@@ -628,6 +917,14 @@ def collect_round(states, heartbeat):
             rec["fails"].append(f"确认/风控异常：{e}")
         verify_records.append(rec)
         verify_by_key[rec["key"]] = rec
+        verified_keys.add(rec["key"])
+
+    # 轮转时间戳：无论成功失败，验证过的币都记录本轮检查时间，下一轮降低其优先级。
+    for key in verified_keys:
+        coin = states.get("coins", {}).get(key)
+        if coin is not None:
+            coin["last_verified_at_utc"] = captured
+            coin["verify_count"] = int(coin.get("verify_count") or 0) + 1
 
     raw_responses = radar.stop_raw_capture()
     finished = datetime.now(timezone.utc)
@@ -636,24 +933,55 @@ def collect_round(states, heartbeat):
     for a in audit:
         rec = verify_by_key.get(a.get("key"))
         prev = states.get("coins", {}).get(a.get("key"))
-        first_seen = (prev or {}).get("first_discovered_at") or captured
-        snapshots.append(build_snapshot(a, rec, captured, first_seen))
+        # 修复：缓存丢失时不能以 now 当首次发现时间，否则旧币会被当成新发现。
+        prior_first = (prev or {}).get("first_discovered_at")
+        if prior_first:
+            first_seen = prior_first
+        elif restore_evidence.get("status") == "state_cache_lost":
+            first_seen = first_present(a.get("signal_time"), a.get("discovery_time"),
+                                       a.get("create_time")) or captured
+        else:
+            first_seen = first_present(a.get("discovery_time"), a.get("signal_time"),
+                                       a.get("create_time")) or captured
+        snap = build_snapshot(a, rec, captured, first_seen)
+        snap["verify_decision"] = next(
+            (d for d in verify_decision_log if d.get("key") == a.get("key")),
+            {"verified": False, "decision": "unknown", "note": "无验证决策记录"})
+        snap["priority_signals"] = measured.get(a.get("key"), {})
+        snap["background"] = background.match_for_candidate(
+            background_info.get("cache"), a.get("symbol"),
+            a.get("discovery_time") or a.get("signal_time") or captured)
+        snapshots.append(snap)
 
     transitions = update_states(states, snapshots, started)
     enrich_derived_fields(snapshots, states)
 
-    # 心跳与空档：只记录/告警，不推送
+    # 心跳/漏跑记录与告警：只记录、只输出 ::warning::，绝不微信推送
     alerts = []
+    if alerts_cache_loss:
+        alerts.append(alerts_cache_loss)
+    if restore_evidence.get("status") in ("state_mismatch_or_partial", "corrupt"):
+        alerts.append(f"状态恢复异常：{restore_evidence.get('status')}；{restore_evidence.get('note', '')}")
     last_success = parse_iso(heartbeat.get("last_success_utc"))
     gap_min = None
+    expected_runs = 0
     if last_success:
         gap_min = round((started - last_success).total_seconds() / 60.0, 2)
+        # 漏跑估算：按 5 分钟目标间隔，理论上应运行的次数减去本次 1 次。
+        if gap_min > SCHEDULE_EXPECTED_MIN:
+            expected_runs = max(0, int(gap_min // SCHEDULE_EXPECTED_MIN) - 1)
         heartbeat.setdefault("gaps_minutes", [])
-        heartbeat["gaps_minutes"].append({"from": heartbeat.get("last_success_utc"),
-                                          "to": captured, "minutes": gap_min})
+        heartbeat["gaps_minutes"].append({
+            "from": heartbeat.get("last_success_utc"), "to": captured,
+            "minutes": gap_min, "expected_interval_min": SCHEDULE_EXPECTED_MIN,
+            "estimated_missed_runs": expected_runs,
+        })
         heartbeat["gaps_minutes"] = heartbeat["gaps_minutes"][-50:]
         if gap_min > HEARTBEAT_GAP_MIN:
-            alerts.append(f"Stage4 Dry 运行间隔 {gap_min} 分钟 > {HEARTBEAT_GAP_MIN} 分钟（GitHub Actions 调度空档）")
+            alerts.append(
+                f"Stage4 Dry 运行间隔 {gap_min} 分钟 > {HEARTBEAT_GAP_MIN} 分钟；"
+                f"按 {SCHEDULE_EXPECTED_MIN} 分钟目标间隔估算漏跑约 {expected_runs} 次"
+                f"（GitHub Actions 调度空档，配置 cron 不代表实际运行）")
     heartbeat["schema"] = SCHEMA
     heartbeat["last_success_utc"] = captured
     heartbeat["last_success_bj"] = started_bj.strftime("%Y-%m-%d %H:%M:%S")
@@ -661,6 +989,11 @@ def collect_round(states, heartbeat):
     heartbeat["over_10_min_count"] = sum(
         1 for g in heartbeat.get("gaps_minutes", [])
         if fnum(g.get("minutes")) and g["minutes"] > HEARTBEAT_GAP_MIN)
+    heartbeat["estimated_missed_runs_total"] = sum(
+        int(g.get("estimated_missed_runs") or 0) for g in heartbeat.get("gaps_minutes", []))
+    heartbeat["schedule_note"] = (
+        "cron */5 仅为目标配置；GitHub 官方允许高峰期延迟或丢弃 schedule 事件，"
+        "不得据配置声称实际每 5 分钟运行")
 
     status_dist = {}
     for rec in states.get("coins", {}).values():
@@ -710,11 +1043,18 @@ def collect_round(states, heartbeat):
             "statuses": statuses,
         },
         "discovery_stats": stats,
+        "state_restore": restore_evidence,
+        "verification_decisions": verify_decision_log,
+        "background_info": {
+            k: v for k, v in background_info.items() if k != "cache"
+        },
         "heartbeat": {
             "current_gap_minutes": gap_min,
             "over_10_min_count": heartbeat.get("over_10_min_count", 0),
             "last_success_utc": heartbeat.get("last_success_utc"),
-            "schedule_expected_minutes": 5,
+            "schedule_expected_minutes": SCHEDULE_EXPECTED_MIN,
+            "estimated_missed_runs_total": heartbeat.get("estimated_missed_runs_total", 0),
+            "schedule_note": heartbeat.get("schedule_note"),
         },
         "alerts": alerts,
         "raw_responses": raw_responses,
@@ -732,6 +1072,7 @@ def collect_round(states, heartbeat):
             "fresh": stats.get("fresh", 0), "stale": stats.get("stale", 0),
             "future": stats.get("future", 0), "bad_time": stats.get("bad_time", 0),
             "verify_attempted": len(verify_records),
+            "verify_deferred": max(0, len(audit) - len(verify_records)),
             "swap_path_confirmed": len(confirmed),
             "risk_passed": len(risk_passed),
             "would_push": 0,
@@ -739,27 +1080,30 @@ def collect_round(states, heartbeat):
             "transitions": len(transitions),
             "field_status_counts": field_counts,
             "api_error_count": len(api_errors),
+            "state_restore_status": restore_evidence.get("status"),
         },
         "api_errors": api_errors,
         "data_coverage_note": (
             "1m/5m/15m 变化与成交额、逐笔买卖笔数/金额、独立买家/卖家、新增持币地址、"
             "净流入、大额交易、关联钱包、前十大持仓、创建者持仓、撤池、合约权限、刷量识别、"
-            "FDV、项目官方/媒体/社区资料：OKX 免费公共接口未实际提供，均标 unknown，不做推断。"),
+            "FDV：OKX 免费公共接口未实际提供，均标 unknown，不做推断。"
+            "项目背景仅接入 OKX 官方公告一类免费公开数据，且仅作辅助，不作为筛选条件。"),
     }
     return record
 
 
 def write_outputs(record):
     tag = now_tag(parse_iso(record["run"]["started_utc"])) + "-" + \
-          (record["run"]["github_run_id"] or "local") + "-" + uuid.uuid4().hex[:8]
+          (record.get("run", {}).get("github_run_id") or "local") + "-" + uuid.uuid4().hex[:8]
     os.makedirs(DRY_DIR, exist_ok=True)
     os.makedirs(RAW_DIR, exist_ok=True)
+    raw_responses = record.get("raw_responses", [])
     raw_name = f"raw-{tag}.json.gz"
     raw_path = os.path.join(RAW_DIR, raw_name)
     with gzip.open(raw_path, "wb") as f:
         f.write(json.dumps({
-            "run": record["run"], "response_count": len(record["raw_responses"]),
-            "responses": record["raw_responses"],
+            "run": record["run"], "response_count": len(raw_responses),
+            "responses": raw_responses,
         }, ensure_ascii=False).encode("utf-8"))
 
     # 逐轮 JSON 保持可读；完整原始响应在同轮独立 gzip 快照中，不覆盖、不删除。
@@ -789,18 +1133,39 @@ def write_outputs(record):
 
 
 def main():
-    radar.log("=== 第四阶段连续只读 Dry 采集（生命周期跟踪/无推送/无状态写回正式仓库）===")
+    radar.log("=== 第四阶段修复版 · 连续只读 Dry 采集（生命周期/风险分离/无推送/无状态写回正式仓库）===")
+    started = datetime.now(timezone.utc)
     states = load_json(STATE_FILE, {"coins": {}})
     heartbeat = load_json(HEARTBEAT_FILE, {})
-    rec = collect_round(states, heartbeat)
+    meta = load_json(STATE_META_FILE, {})
+    now_run_id = os.environ.get("GITHUB_RUN_ID", "local")
+
+    # 恢复证据：先判定再采集，缓存丢失不制造虚假新发现
+    restore_evidence = assess_state_restore(states, heartbeat, meta, started)
+    radar.log(f"[Stage4恢复] {restore_evidence['status']}：{restore_evidence['note']}")
+
+    # 背景数据：低频刷新官方公告，失败不阻断采集
+    try:
+        bg_cache, bg_meta = background.refresh(STATE_DIR, radar.http_get_json, now=started)
+        background_info = {"status": "ok", "meta": bg_meta, "cache": bg_cache,
+                           "item_count": len(bg_cache.get("items") or [])}
+    except Exception as e:
+        background_info = {"status": "error", "note": f"背景数据刷新异常（不影响采集）：{e}",
+                           "cache": None}
+
+    rec = collect_round(states, heartbeat, restore_evidence, background_info)
     atomic_write_json(STATE_FILE, states)
     atomic_write_json(HEARTBEAT_FILE, heartbeat)
+    atomic_write_json(STATE_META_FILE, build_state_meta(states, now_run_id, started))
     round_path, daily = write_outputs(rec)
     radar.log(f"[Stage4] 逐轮快照：{round_path}")
     radar.log(f"[Stage4] 每日汇总：{daily['day_bj']}（独立 round 文件，不覆盖）")
     radar.log("[Stage4摘要] " + json.dumps(rec["summary"], ensure_ascii=False))
     radar.log(f"[Stage4] 原始响应 {rec['raw_response_count']} 条；心跳间隔 "
               f"{rec['heartbeat']['current_gap_minutes']} 分钟；告警 {len(rec['alerts'])} 条")
+    radar.log(f"[Stage4] 状态恢复={rec['state_restore']['status']}；"
+              f"验证 {rec['summary']['verify_attempted']} / 延后 {rec['summary']['verify_deferred']}；"
+              f"背景公告 {background_info.get('item_count', 'unknown')} 条")
     for alert in rec["alerts"]:
         radar.log("::warning::" + alert)
     if rec["lifecycle"]["transitions_this_round"]:

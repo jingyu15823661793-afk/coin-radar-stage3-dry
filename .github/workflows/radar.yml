@@ -1,8 +1,9 @@
-name: 新币雷达 · 第四阶段连续只读 Dry 采集
+name: 新币雷达 · 第四阶段修复版连续只读 Dry 采集
 
-# 独立测试仓库专用工作流。
-# 本仓库默认分支即本文件所在分支，GitHub 的 schedule 定时只对默认分支生效，
-# 因此每 5 分钟自动触发可真实运行，且与原 coin-radar-cloud 仓库完全隔离。
+# 独立测试仓库专用工作流（dev-stage4-fix，仅本独立 Dry 仓库）。
+# GitHub 的 schedule 定时只对默认分支生效，且官方明确：高峰期可能延迟或丢弃定时事件。
+# 因此「配置 */5」≠「实际每 5 分钟运行」；实际间隔由 heartbeat/漏跑记录如实统计，
+# 与本仓库外的正式 coin-radar-cloud 仓库完全隔离。
 on:
   schedule:
     - cron: '*/5 * * * *'
@@ -13,10 +14,11 @@ on:
         required: false
         default: 'manual dry'
 
-# 只写审计 artifact；绝不提交状态、绝不推送微信。
+# 只写审计 artifact；绝不提交状态、绝不推送微信、绝不读 Secrets。
 permissions:
   contents: read
 
+# 单并发、不取消进行中的运行：避免两份进程同时恢复并覆盖同一 cache（并发覆盖风险）。
 concurrency:
   group: stage3-dry-monitor
   cancel-in-progress: false
@@ -34,10 +36,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      # 第四阶段需要跨轮保存生命周期状态，但不提交回仓库、不写正式状态文件。
-      # GitHub Actions 内置 cache 为免费能力；run_id 作为 key 保证每轮独立保存，
-      # restore-keys 取回上一轮状态。缓存内容只含本独立仓库的 Dry 状态。
+      # 跨轮状态仅通过 Actions cache 传递（免费能力），不提交回仓库、不写正式状态文件。
+      # key 含 run_id 保证每轮独立保存；restore-keys 取回上一轮。
+      # cache 只做「加速与延续」，永久历史以每轮独立 artifact 快照为准，绝不作为永久数据库。
       - name: 恢复上一轮生命周期状态（仅 Actions 缓存）
+        id: state-cache
         uses: actions/cache@v4
         with:
           path: .dry-state
@@ -45,23 +48,46 @@ jobs:
           restore-keys: |
             stage4-dry-state-
 
-      # 关键：本工作流不注入任何推送密钥，也不调用任何推送函数。
-      # 本步只运行第四阶段只读 Dry 采集器，不执行正式版的 normal/test 推送路径。
-      - name: 运行第四阶段 Dry 采集（只读/无推送）
+      - name: 记录缓存恢复证据
         run: |
-          python dry_monitor.py 2>&1 | tee dry_stdout.log
+          echo "cache_hit=${{ steps.state-cache.outputs.cache-hit }}" | tee -a dry_stdout.log
+          echo "cache_key=${{ steps.state-cache.outputs.cache-matched-key }}" | tee -a dry_stdout.log
+          echo "run_id=${{ github.run_id }}" | tee -a dry_stdout.log
+
+      # 本工作流不注入任何推送密钥、不调用任何推送函数。
+      # 只运行第四阶段修复版只读 Dry 采集器；不执行正式版 normal/test 推送路径。
+      - name: 运行第四阶段修复版 Dry 采集（只读/无推送）
+        run: |
+          python dry_monitor.py 2>&1 | tee -a dry_stdout.log
           test ${PIPESTATUS[0]} -eq 0
 
-      - name: 上传本轮 Dry 审计证据
+      # 保留策略（控制 GitHub 免费额度，公开仓库 artifact 存储额度有限）：
+      #   - 高频逐轮审计证据（raw gzip + stdout）：3 天，避免 14 天稳态超 500MB 额度；
+      #   - 生命周期状态与每日汇总：30 天，关键追溯信息保留更久且体积很小；
+      #   关键回测数据（round JSON 中的 lifecycle/verification_decisions/risk_labels）
+      #   随每日汇总一并保存 30 天，删除的仅是短期重复的原始响应 gzip。
+      - name: 上传本轮高频原始证据（3 天）
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: stage4-dry-round-${{ github.run_id }}
+          name: stage4-raw-${{ github.run_id }}
           path: |
-            dry_rounds/
             raw_snapshots/
-            daily_summary/
-            .dry-state/
             dry_stdout.log
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 3
+
+      - name: 上传生命周期状态与每日汇总（30 天，可追溯）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage4-lifecycle-${{ github.run_id }}
+          path: |
+            dry_rounds/
+            daily_summary/
+            .dry-state/token_states.json
+            .dry-state/heartbeat.json
+            .dry-state/state_meta.json
+            .dry-state/background.json
+          if-no-files-found: warn
+          retention-days: 30
