@@ -150,6 +150,26 @@ HTTP_RETRIES = 1                      # 失败重试 1 次（共 2 次尝试）
 CONSECUTIVE_FAIL_ALERT = 3            # 连续 3 次运行失败发微信报警
 
 BJ_TZ = timezone(timedelta(hours=8))
+
+# 第四阶段只读审计：显式开启时，把每个 OKX 公共接口原始 JSON 响应留在内存中，
+# 由 dry_monitor.py 写入独立快照文件。默认关闭，不改变正式路径行为。
+RAW_CAPTURE = {"enabled": False, "items": []}
+
+
+def start_raw_capture():
+    """开启本轮原始响应捕获（仅独立 Dry 审计调用）。"""
+    RAW_CAPTURE["enabled"] = True
+    RAW_CAPTURE["items"] = []
+
+
+def stop_raw_capture():
+    """停止捕获并取出本轮原始响应；不写任何文件、不推送。"""
+    RAW_CAPTURE["enabled"] = False
+    items = list(RAW_CAPTURE["items"])
+    RAW_CAPTURE["items"] = []
+    return items
+
+
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
@@ -199,7 +219,14 @@ def http_get_json(url, timeout=HTTP_TIMEOUT, retries=HTTP_RETRIES):
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.build_opener().open(req, timeout=timeout) as resp:
-                return json.loads(resp.read().decode("utf-8"))
+                data = json.loads(resp.read().decode("utf-8"))
+                if RAW_CAPTURE["enabled"]:
+                    RAW_CAPTURE["items"].append({
+                        "url": url,
+                        "captured_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                        "response": data,
+                    })
+                return data
         except Exception as e:
             last_err = e
             if attempt < retries:
@@ -595,7 +622,7 @@ def fetch_gems_candidates():
                 "max_increase_multiplier": fnum(g.get("maxIncreaseMultiplier")),
                 "max_increase_percentage": fnum(g.get("maxIncreasePercentage")),
                 "gems_type": g.get("gemsType"), "signal_label": g.get("signalLabel"),
-                "token_info": ti,
+                "token_info": ti, "raw": g,
             })
     status = "failed" if ok_chains == 0 else ("partial" if fail_chains else "ok")
     log(f"[发现·gems] 汇总 {len(out)} 条候选，成功链 {ok_chains}/{len(GEMS_CHAINS)}，status={status}")
@@ -643,6 +670,7 @@ def fetch_hot_search_candidates():
             "risk_level": r.get("riskLevel"), "risk_control_level": r.get("riskControlLevel"),
             "token_tag_vo": r.get("tokenTagVO") or {},
             "tags": r.get("tagList") or [],
+            "raw": r,
         })
     log(f"[发现·hot] 汇总 {len(out)} 条候选（固定热搜榜，非全量新币列表）")
     return out, "ok"
@@ -700,13 +728,28 @@ def discover_new_tokens(with_audit=False):
     for r in by_key.values():
         _a = {
             "key": r.get("key"), "chain": r.get("chain"),
+            "chain_id": r.get("chain_id") or r.get("chain"),
             "chain_name": r.get("chain_name"), "address": r.get("address"),
-            "symbol": r.get("symbol"), "source": r.get("source"),
+            "symbol": r.get("symbol"), "name": r.get("name"),
+            "source": r.get("source"),
             "discovery_kind": r.get("discovery_kind"),
             "discovery_time": _fmt_ts(r.get("discovery_dt")),
             "create_time": r.get("create_time"), "signal_time": r.get("signal_time"),
             "raw_tokenCreateTime": (r.get("token_info") or {}).get("tokenCreateTime"),
             "also_in_hot_search": bool(r.get("also_in_hot_search")),
+            # 第四阶段：身份/行情/原始记录扩展，不改变筛选判定
+            "pool_address": None,  # 发现源不提供池地址，确认层命中后由 dry_monitor 回填
+            "market_snapshot_from_discovery": {
+                "price": r.get("price"), "change1h": r.get("change1h"),
+                "change4h": r.get("change4h"), "change24h": r.get("change24h"),
+                "total_liquidity": r.get("total_liquidity"),
+                "market_cap": r.get("market_cap"), "volume": r.get("volume"),
+                "volume24h": r.get("volume24h"),
+                "first_signal_mcap": r.get("first_signal_mcap"),
+                "current_mcap": r.get("current_mcap"),
+                "max_increase_multiplier": r.get("max_increase_multiplier"),
+            },
+            "raw_record": r.get("raw"),
         }
         dt = r.get("discovery_dt")
         age = age_minutes(dt)

@@ -1,3 +1,6 @@
 dry_rounds/
+raw_snapshots/
+daily_summary/
+.dry-state/
 __pycache__/
 *.pyc

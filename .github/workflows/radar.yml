@@ -1,4 +1,4 @@
-name: 新币雷达 · 第三阶段连续云端 Dry 监控
+name: 新币雷达 · 第四阶段连续只读 Dry 采集
 
 # 独立测试仓库专用工作流。
 # 本仓库默认分支即本文件所在分支，GitHub 的 schedule 定时只对默认分支生效，
@@ -34,9 +34,20 @@ jobs:
         with:
           python-version: '3.12'
 
+      # 第四阶段需要跨轮保存生命周期状态，但不提交回仓库、不写正式状态文件。
+      # GitHub Actions 内置 cache 为免费能力；run_id 作为 key 保证每轮独立保存，
+      # restore-keys 取回上一轮状态。缓存内容只含本独立仓库的 Dry 状态。
+      - name: 恢复上一轮生命周期状态（仅 Actions 缓存）
+        uses: actions/cache@v4
+        with:
+          path: .dry-state
+          key: stage4-dry-state-${{ github.run_id }}
+          restore-keys: |
+            stage4-dry-state-
+
       # 关键：本工作流不注入任何推送密钥，也不调用任何推送函数。
-      # 本步只运行只读 Dry 记录器，不执行正式版的 normal/test 推送路径。
-      - name: 运行第三阶段 Dry 监控（只读记录）
+      # 本步只运行第四阶段只读 Dry 采集器，不执行正式版的 normal/test 推送路径。
+      - name: 运行第四阶段 Dry 采集（只读/无推送）
         run: |
           python dry_monitor.py 2>&1 | tee dry_stdout.log
           test ${PIPESTATUS[0]} -eq 0
@@ -45,9 +56,12 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: dry-round-${{ github.run_id }}
+          name: stage4-dry-round-${{ github.run_id }}
           path: |
             dry_rounds/
+            raw_snapshots/
+            daily_summary/
+            .dry-state/
             dry_stdout.log
           if-no-files-found: warn
           retention-days: 14
